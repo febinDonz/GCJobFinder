@@ -1,25 +1,125 @@
 {
- "generatedAt": "2026-12-24T17:51:50+00:00",
+ "generatedAt": "2026-12-25T03:14:05+00:00",
  "jobs": [
   {
-   "id": "gc-jobs-ecf2888b4517",
-   "title": "Canadian Food Inspection Agency — ​​Food Safety and Science Branch",
-   "employer": "Canadian Food Inspection Agency",
-   "government": "Federal",
-   "region": "Canada",
-   "location": "Canada-wide",
-   "salary": "$64,790 to $81,975",
+   "id": "nwt-3f3441ffa1a8",
+   "title": "Quality Specialist, Child and Family Services and Adoptions Services $116k - $138k Yellowknife Closes: Jan 6, 2027 Posted 2 days ago",
+   "employer": "Government of the Northwest Territories",
+   "government": "Territorial",
+   "region": "Northwest Territories",
+   "location": "Northwest Territories",
+   "salary": "",
    "posted": "",
-   "closing": "2026-12-24",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page2440?fromMenu=true",
-   "direct": false,
-   "source": "gc-jobs",
-   "sourceLabel": "GC Jobs (federal public service)",
+   "closing": "",
+   "url": "https://www.gov.nt.ca/careers/en/job/28659",
+   "direct": true,
+   "source": "nwt",
+   "sourceLabel": "Government of the Northwest Territories",
    "arrangement": "On-site",
    "student": false,
-   "description": "Canadian Food Inspection Agency - ​​Food Safety and Science Branch. Canada-wide",
-   "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "description": "Quality Specialist, Child and Family Services and Adoptions Services $116k - $138k Yellowknife Closes: Jan 6, 2027 Posted 2 days ago",
+   "firstSeen": "2026-12-25",
+   "lastSeen": "2026-12-25"
+  },
+  {
+   "id": "nwt-0114be1ec933",
+   "title": "Manager, Communications and Public Affairs $127k - $152k Yellowknife Closes: Jan 11, 2027 Posted 3 days ago",
+   "employer": "Government of the Northwest Territories",
+   "government": "Territorial",
+   "region": "Northwest Territories",
+   "location": "Northwest Territories",
+   "salary": "",
+   "posted": "",
+   "closing": "",
+   "url": "https://www.gov.nt.ca/careers/en/job/28708",
+   "direct": true,
+   "source": "nwt",
+   "sourceLabel": "Government of the Northwest Territories",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Manager, Communications and Public Affairs $127k - $152k Yellowknife Closes: Jan 11, 2027 Posted 3 days ago",
+   "firstSeen": "2026-12-25",
+   "lastSeen": "2026-12-25"
+  },
+  {
+   "id": "nwt-98db44631c60",
+   "title": "Senior Technical Officer, Code Compliance $127k - $152k Yellowknife Closes: Jan 7, 2027 Posted 3 days ago",
+   "employer": "Government of the Northwest Territories",
+   "government": "Territorial",
+   "region": "Northwest Territories",
+   "location": "Northwest Territories",
+   "salary": "",
+   "posted": "",
+   "closing": "",
+   "url": "https://www.gov.nt.ca/careers/en/job/28732",
+   "direct": true,
+   "source": "nwt",
+   "sourceLabel": "Government of the Northwest Territories",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Senior Technical Officer, Code Compliance $127k - $152k Yellowknife Closes: Jan 7, 2027 Posted 3 days ago",
+   "firstSeen": "2026-12-25",
+   "lastSeen": "2026-12-25"
+  },
+  {
+   "id": "nwt-547c70be7a5b",
+   "title": "Grade 3 Teacher Inuvik Open until filled Posted 6 days ago",
+   "employer": "Government of the Northwest Territories",
+   "government": "Territorial",
+   "region": "Northwest Territories",
+   "location": "Northwest Territories",
+   "salary": "",
+   "posted": "",
+   "closing": "",
+   "url": "https://www.gov.nt.ca/careers/en/job/28735",
+   "direct": true,
+   "source": "nwt",
+   "sourceLabel": "Government of the Northwest Territories",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Grade 3 Teacher Inuvik Open until filled Posted 6 days ago",
+   "firstSeen": "2026-12-25",
+   "lastSeen": "2026-12-25"
+  },
+  {
+   "id": "nwt-d1b11103f4ed",
+   "title": "Renewable Resource Officer II $96k - $115k Inuvik Closes: Jan 15, 2027 Posted 6 days ago",
+   "employer": "Government of the Northwest Territories",
+   "government": "Territorial",
+   "region": "Northwest Territories",
+   "location": "Northwest Territories",
+   "salary": "",
+   "posted": "",
+   "closing": "",
+   "url": "https://www.gov.nt.ca/careers/en/job/28728",
+   "direct": true,
+   "source": "nwt",
+   "sourceLabel": "Government of the Northwest Territories",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Renewable Resource Officer II $96k - $115k Inuvik Closes: Jan 15, 2027 Posted 6 days ago",
+   "firstSeen": "2026-12-25",
+   "lastSeen": "2026-12-25"
+  },
+  {
+   "id": "nwt-142ee1fbe772",
+   "title": "Supervisor Accounts Receivable $92k - $110k Yellowknife Closes: Jan 6, 2027 Posted 1 week ago",
+   "employer": "Government of the Northwest Territories",
+   "government": "Territorial",
+   "region": "Northwest Territories",
+   "location": "Northwest Territories",
+   "salary": "",
+   "posted": "",
+   "closing": "",
+   "url": "https://www.gov.nt.ca/careers/en/job/28711",
+   "direct": true,
+   "source": "nwt",
+   "sourceLabel": "Government of the Northwest Territories",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Supervisor Accounts Receivable $92k - $110k Yellowknife Closes: Jan 6, 2027 Posted 1 week ago",
+   "firstSeen": "2026-12-25",
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "alberta-29d031264bff",
@@ -39,7 +139,7 @@
    "student": false,
    "description": "Legal Assistant in Edmonton, AB",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "alberta-9f8a365c16f1",
@@ -59,27 +159,7 @@
    "student": false,
    "description": "Construction Technologist in Peace River, AB",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
-  },
-  {
-   "id": "alberta-2f2c39fc4561",
-   "title": "Justice of the Peace",
-   "employer": "Alberta Public Service",
-   "government": "Provincial",
-   "region": "Alberta",
-   "location": "Various Locations, AB",
-   "salary": "",
-   "posted": "2026-12-24",
-   "closing": "",
-   "url": "https://jobpostings.alberta.ca/job/Various-Locations-Justice-of-the-Peace/572561217/",
-   "direct": true,
-   "source": "alberta",
-   "sourceLabel": "Alberta Public Service",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Justice of the Peace in Various Locations, AB",
-   "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "alberta-3040249d785b",
@@ -99,7 +179,27 @@
    "student": false,
    "description": "Judicial Paralegal Team Lead in Edmonton, AB",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
+  },
+  {
+   "id": "alberta-2f2c39fc4561",
+   "title": "Justice of the Peace",
+   "employer": "Alberta Public Service",
+   "government": "Provincial",
+   "region": "Alberta",
+   "location": "Various Locations, AB",
+   "salary": "",
+   "posted": "2026-12-24",
+   "closing": "",
+   "url": "https://jobpostings.alberta.ca/job/Various-Locations-Justice-of-the-Peace/572561217/",
+   "direct": true,
+   "source": "alberta",
+   "sourceLabel": "Alberta Public Service",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Justice of the Peace in Various Locations, AB",
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-ad2cde41d10c",
@@ -119,27 +219,7 @@
    "student": false,
    "description": "Ad No : 45928 Job Classification(s) : FI3 Financial Officer 3 Job Type(s) : Regular/full-time Department : Public Service Delivery Location(s) : Winnipeg MB Salary(s) : FI3 $72,702.00 - $89,459.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-24 Posted Date : 2026-12-24 Posting Type : Open",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
-  },
-  {
-   "id": "nwt-6f63cd9228fd",
-   "title": "Quality Specialist, Child and Family Services and Adoptions Services $116k - $138k Yellowknife Closes: Jan 6, 2027 Posted 1 day ago",
-   "employer": "Government of the Northwest Territories",
-   "government": "Territorial",
-   "region": "Northwest Territories",
-   "location": "Northwest Territories",
-   "salary": "",
-   "posted": "",
-   "closing": "",
-   "url": "https://www.gov.nt.ca/careers/en/job/28659",
-   "direct": true,
-   "source": "nwt",
-   "sourceLabel": "Government of the Northwest Territories",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Quality Specialist, Child and Family Services and Adoptions Services $116k - $138k Yellowknife Closes: Jan 6, 2027 Posted 1 day ago",
-   "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "nwt-34fcbdffce5c",
@@ -159,7 +239,7 @@
    "student": false,
    "description": "Seasonal Parks and Tourism Officer I $84k - $101k Yellowknife Closes: Jan 4, 2027 Posted 2 days ago",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "nwt-635703bb8794",
@@ -179,7 +259,7 @@
    "student": false,
    "description": "Senior Driver Examiner $96k - $115k Yellowknife Closes: Jan 4, 2027 Posted 2 days ago",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "nwt-f5f20b8b4880",
@@ -199,47 +279,7 @@
    "student": false,
    "description": "Relief Seasonal Parks and Tourism Officer II Yellowknife Closes: Jan 4, 2027 Posted 2 days ago",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
-  },
-  {
-   "id": "nwt-108304c070d5",
-   "title": "Manager, Communications and Public Affairs $127k - $152k Yellowknife Closes: Jan 11, 2027 Posted 2 days ago",
-   "employer": "Government of the Northwest Territories",
-   "government": "Territorial",
-   "region": "Northwest Territories",
-   "location": "Northwest Territories",
-   "salary": "",
-   "posted": "",
-   "closing": "",
-   "url": "https://www.gov.nt.ca/careers/en/job/28708",
-   "direct": true,
-   "source": "nwt",
-   "sourceLabel": "Government of the Northwest Territories",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Manager, Communications and Public Affairs $127k - $152k Yellowknife Closes: Jan 11, 2027 Posted 2 days ago",
-   "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
-  },
-  {
-   "id": "nwt-71a751e73e41",
-   "title": "Senior Technical Officer, Code Compliance $127k - $152k Yellowknife Closes: Jan 7, 2027 Posted 2 days ago",
-   "employer": "Government of the Northwest Territories",
-   "government": "Territorial",
-   "region": "Northwest Territories",
-   "location": "Northwest Territories",
-   "salary": "",
-   "posted": "",
-   "closing": "",
-   "url": "https://www.gov.nt.ca/careers/en/job/28732",
-   "direct": true,
-   "source": "nwt",
-   "sourceLabel": "Government of the Northwest Territories",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Senior Technical Officer, Code Compliance $127k - $152k Yellowknife Closes: Jan 7, 2027 Posted 2 days ago",
-   "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "nwt-9123c6d4bb9b",
@@ -259,7 +299,7 @@
    "student": false,
    "description": "Business Development Officer $106k - $126k Fort Smith Closes: Jan 4, 2027 Posted 3 days ago",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "nwt-3b53e4fe0779",
@@ -279,47 +319,7 @@
    "student": false,
    "description": "Maintenance Control Technician $88k - $105k Fort Smith Open until filled Posted 3 days ago",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
-  },
-  {
-   "id": "nwt-daa72271ee0f",
-   "title": "Grade 3 Teacher Inuvik Open until filled Posted 5 days ago",
-   "employer": "Government of the Northwest Territories",
-   "government": "Territorial",
-   "region": "Northwest Territories",
-   "location": "Northwest Territories",
-   "salary": "",
-   "posted": "",
-   "closing": "",
-   "url": "https://www.gov.nt.ca/careers/en/job/28735",
-   "direct": true,
-   "source": "nwt",
-   "sourceLabel": "Government of the Northwest Territories",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Grade 3 Teacher Inuvik Open until filled Posted 5 days ago",
-   "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
-  },
-  {
-   "id": "nwt-493eb2ab781b",
-   "title": "Renewable Resource Officer II $96k - $115k Inuvik Closes: Jan 15, 2027 Posted 5 days ago",
-   "employer": "Government of the Northwest Territories",
-   "government": "Territorial",
-   "region": "Northwest Territories",
-   "location": "Northwest Territories",
-   "salary": "",
-   "posted": "",
-   "closing": "",
-   "url": "https://www.gov.nt.ca/careers/en/job/28728",
-   "direct": true,
-   "source": "nwt",
-   "sourceLabel": "Government of the Northwest Territories",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Renewable Resource Officer II $96k - $115k Inuvik Closes: Jan 15, 2027 Posted 5 days ago",
-   "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "nwt-d3bb0bc50bbc",
@@ -339,7 +339,7 @@
    "student": false,
    "description": "Ministerial Press Secretary $116k - $138k Yellowknife Closes: Jan 11, 2027 Posted 6 days ago",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "nwt-a3f43bf56c64",
@@ -359,27 +359,7 @@
    "student": false,
    "description": "Expert Advisor, Implementation $133k - $159k Yellowknife Closes: Jan 18, 2027 Posted 6 days ago",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
-  },
-  {
-   "id": "nwt-58a6ee140921",
-   "title": "Supervisor Accounts Receivable $92k - $110k Yellowknife Closes: Jan 6, 2027 Posted 6 days ago",
-   "employer": "Government of the Northwest Territories",
-   "government": "Territorial",
-   "region": "Northwest Territories",
-   "location": "Northwest Territories",
-   "salary": "",
-   "posted": "",
-   "closing": "",
-   "url": "https://www.gov.nt.ca/careers/en/job/28711",
-   "direct": true,
-   "source": "nwt",
-   "sourceLabel": "Government of the Northwest Territories",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Supervisor Accounts Receivable $92k - $110k Yellowknife Closes: Jan 6, 2027 Posted 6 days ago",
-   "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "nwt-72d3ad07ccac",
@@ -399,7 +379,7 @@
    "student": false,
    "description": "Licensed Practical Nurse, Long Term Care $88k - $105k Fort Simpson Closes: Jan 7, 2027 Posted 1 week ago",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "nwt-e14c09594531",
@@ -419,7 +399,7 @@
    "student": false,
    "description": "Medical Radiation Technologist - Amended $96k - $115k Yellowknife Open until filled Posted 1 week ago",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "nwt-c8f98a737226",
@@ -439,7 +419,7 @@
    "student": false,
    "description": "Senior Procurement Specialist $111k - $132k Fort Smith Closes: Jan 5, 2027 Posted 1 week ago",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "nwt-f393bef8811c",
@@ -459,7 +439,7 @@
    "student": false,
    "description": "Relief Liquor and Cannabis Inspector Inuvik Closes: Jan 12, 2027 Posted 1 week ago",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "nwt-4ad2f24d3d54",
@@ -479,7 +459,7 @@
    "student": false,
    "description": "Relief Liquor and Cannabis Inspector Fort Simpson Closes: Jan 8, 2027 Posted 1 week ago",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "nwt-b25b68b96564",
@@ -499,7 +479,7 @@
    "student": false,
    "description": "Manager, Communicable Disease Control $127k - $152k Yellowknife Closes: Jan 11, 2027 Posted 1 week ago",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "nwt-c8a090b23567",
@@ -519,7 +499,7 @@
    "student": false,
    "description": "Hearing Aid Practitioner - Term to October 01, 2027 $92k - $110k Yellowknife Open until filled Posted 1 week ago",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "nwt-15a79ed00643",
@@ -539,7 +519,7 @@
    "student": false,
    "description": "Relief Custodian $60k - $72k Inuvik Closes: Jan 11, 2027 Posted 1 week ago",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "jb-nova-scotia-2d5998cbae74",
@@ -579,7 +559,7 @@
    "student": false,
    "description": "Destination BC Corp. opportunity in Vancouver, BC, CA V6B 0N8",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "bc-cafee1695fc2",
@@ -599,7 +579,7 @@
    "student": false,
    "description": "Social Dev & Poverty Reduction opportunity in Nelson, BC, CA V1L 6K1",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "alberta-cfa6ad8035f3",
@@ -619,7 +599,7 @@
    "student": false,
    "description": "Senior Business Analyst - Supply Chain Management (SCM) in Edmonton, AB",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "alberta-696b303403e0",
@@ -639,7 +619,7 @@
    "student": false,
    "description": "Executive Assistant in Edmonton, AB",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-6829af222e43",
@@ -659,7 +639,7 @@
    "student": false,
    "description": "Ad No : 45926 Job Classification(s) : PM4 Planning Program Analyst 4 Job Type(s) : Regular/full-time Department : Intergovernmental Affairs and International Relations Location(s) : Winnipeg MB Salary(s) : PM4 $86,168.00 - $112,476.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-15 Posted Date : 2026-12-23 Posting Type : Open",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-5badb8c6c007",
@@ -679,7 +659,7 @@
    "student": false,
    "description": "Ad No : 45875 Job Classification(s) : SI3 Safety Health Officer 3 Job Type(s) : Regular/full-time Department : Department of Labour and Immigration Location(s) : Winnipeg MB Salary(s) : SI3 $75,694.00 - $98,776.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-11 Posted Date : 2026-12-23 Posting Type : Open",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-6e0a401e42cc",
@@ -699,7 +679,7 @@
    "student": false,
    "description": "Ad No : 45927 Job Classification(s) : FI5 Financial Officer 5 Job Type(s) : Regular/full-time Department : Public Service Delivery Location(s) : Winnipeg MB Salary(s) : FI5 $83,123.00 - $109,034.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-10 Posted Date : 2026-12-23 Posting Type : Open",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "jb-nova-scotia-3b2419b2cf3e",
@@ -762,66 +742,6 @@
    "lastSeen": "2026-12-24"
   },
   {
-   "id": "gc-jobs-2f3de2fa3b80",
-   "title": "Open positions — Canadian Commercial Corporation",
-   "employer": "Canadian Commercial Corporation",
-   "government": "Federal",
-   "region": "Canada",
-   "location": "Canada-wide",
-   "salary": "",
-   "posted": "",
-   "closing": "2026-12-24",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page2440?fromMenu=true",
-   "direct": false,
-   "source": "gc-jobs",
-   "sourceLabel": "GC Jobs (federal public service)",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Current openings may be available with Canadian Commercial Corporation in Canada-wide.",
-   "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
-  },
-  {
-   "id": "gc-jobs-7e2e8d68fe8b",
-   "title": "Open positions — House of Commons Administration",
-   "employer": "House of Commons Administration",
-   "government": "Federal",
-   "region": "Canada",
-   "location": "Canada-wide",
-   "salary": "",
-   "posted": "",
-   "closing": "2026-12-24",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page2440?fromMenu=true",
-   "direct": false,
-   "source": "gc-jobs",
-   "sourceLabel": "GC Jobs (federal public service)",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Current openings may be available with House of Commons Administration in Canada-wide.",
-   "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
-  },
-  {
-   "id": "gc-jobs-2123df137abf",
-   "title": "Natural Resources Canada — CanmetENERGY in Varennes",
-   "employer": "Natural Resources Canada",
-   "government": "Federal",
-   "region": "Canada",
-   "location": "Canada-wide",
-   "salary": "$81,945 to $93,676",
-   "posted": "",
-   "closing": "2026-12-24",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page2440?fromMenu=true",
-   "direct": false,
-   "source": "gc-jobs",
-   "sourceLabel": "GC Jobs (federal public service)",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Natural Resources Canada - CanmetENERGY in Varennes. Canada-wide",
-   "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
-  },
-  {
    "id": "gc-jobs-351d906c9fec",
    "title": "Open positions — National Arts Centre Corporation",
    "employer": "National Arts Centre Corporation",
@@ -839,7 +759,7 @@
    "student": false,
    "description": "Current openings may be available with National Arts Centre Corporation in Canada-wide.",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "gc-jobs-37274995e572",
@@ -859,7 +779,7 @@
    "student": false,
    "description": "Current openings may be available with Federal Economic Development Agency for Northern Ontario in Canada-wide.",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "gc-jobs-8464a3501916",
@@ -879,7 +799,7 @@
    "student": false,
    "description": "Current openings may be available with Canadian Museum of Nature in Canada-wide.",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "bc-6a727b4d4974",
@@ -899,7 +819,7 @@
    "student": false,
    "description": "Children & Family Development opportunity in Multiple Locations, BC, CA (Primary) North Vancouver, BC, CA V7P 3M7 Pemberton, BC, CA V0N 2L0",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "bc-4975df863176",
@@ -919,27 +839,7 @@
    "student": false,
    "description": "Children & Family Development opportunity in Daajing Giids, BC, CA V0T 1S0 Dawson Creek, BC, CA V1G 4X3 Multiple Locations, BC, CA (Primary) Quesnel, BC, CA V2J 6W6",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
-  },
-  {
-   "id": "alberta-59ea19d92b47",
-   "title": "Senior Policy Analyst",
-   "employer": "Alberta Public Service",
-   "government": "Provincial",
-   "region": "Alberta",
-   "location": "Edmonton, AB",
-   "salary": "",
-   "posted": "2026-12-23",
-   "closing": "",
-   "url": "https://jobpostings.alberta.ca/job/Edmonton-Senior-Policy-Analyst/606733817/",
-   "direct": true,
-   "source": "alberta",
-   "sourceLabel": "Alberta Public Service",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Senior Policy Analyst in Edmonton, AB",
-   "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "alberta-622d414b7ae6",
@@ -959,7 +859,27 @@
    "student": false,
    "description": "Project Manager in Calgary, AB",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
+  },
+  {
+   "id": "alberta-59ea19d92b47",
+   "title": "Senior Policy Analyst",
+   "employer": "Alberta Public Service",
+   "government": "Provincial",
+   "region": "Alberta",
+   "location": "Edmonton, AB",
+   "salary": "",
+   "posted": "2026-12-23",
+   "closing": "",
+   "url": "https://jobpostings.alberta.ca/job/Edmonton-Senior-Policy-Analyst/606733817/",
+   "direct": true,
+   "source": "alberta",
+   "sourceLabel": "Alberta Public Service",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Senior Policy Analyst in Edmonton, AB",
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "alberta-e81e26c4a0b8",
@@ -979,7 +899,7 @@
    "student": false,
    "description": "Manager, Financial Reporting and Consolidation in Edmonton, AB",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "alberta-6b825cb739a7",
@@ -999,27 +919,7 @@
    "student": false,
    "description": "Procurement and Contract Coordinator in Edmonton, AB",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
-  },
-  {
-   "id": "alberta-849fe3fb9ca8",
-   "title": "Issues Manager",
-   "employer": "Alberta Public Service",
-   "government": "Provincial",
-   "region": "Alberta",
-   "location": "Edmonton, AB",
-   "salary": "",
-   "posted": "2026-12-23",
-   "closing": "",
-   "url": "https://jobpostings.alberta.ca/job/Edmonton-Issues-Manager/609222317/",
-   "direct": true,
-   "source": "alberta",
-   "sourceLabel": "Alberta Public Service",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Issues Manager in Edmonton, AB",
-   "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "alberta-6b67535a5da9",
@@ -1039,7 +939,7 @@
    "student": false,
    "description": "Family Court Counsellor in Red Deer, AB",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "alberta-999148acca54",
@@ -1059,7 +959,27 @@
    "student": false,
    "description": "Senior Project Manager in Calgary, AB",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
+  },
+  {
+   "id": "alberta-849fe3fb9ca8",
+   "title": "Issues Manager",
+   "employer": "Alberta Public Service",
+   "government": "Provincial",
+   "region": "Alberta",
+   "location": "Edmonton, AB",
+   "salary": "",
+   "posted": "2026-12-23",
+   "closing": "",
+   "url": "https://jobpostings.alberta.ca/job/Edmonton-Issues-Manager/609222317/",
+   "direct": true,
+   "source": "alberta",
+   "sourceLabel": "Alberta Public Service",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Issues Manager in Edmonton, AB",
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-8044788116c0",
@@ -1079,7 +999,7 @@
    "student": false,
    "description": "Ad No : 45911 Job Classification(s) : AY4 Administrative Assistant 4 Job Type(s) : Regular/full-time Department : Manitoba Justice Location(s) : Brandon MB, Westman Region MB Salary(s) : AY4 $54,489.00 - $63,624.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-03 Posted Date : 2026-12-23 Posting Type : Open",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "nwt-9dc0cdc07da2",
@@ -1099,7 +1019,7 @@
    "student": false,
    "description": "Licensed Practical Nurse, Home Care $88k - $105k Yellowknife Closes: Jan 8, 2027 Posted 1 week ago",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "nwt-07fe171a34a8",
@@ -1119,7 +1039,7 @@
    "student": false,
    "description": "Public Health Nurse $106k - $126k Yellowknife Open until filled Posted 1 week ago",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "nwt-c0d3cf54fbbf",
@@ -1139,7 +1059,7 @@
    "student": false,
    "description": "Territorial Specialist, Autism Spectrum Disorder $111k - $132k Yellowknife Open until filled Posted 1 week ago",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "nwt-11a89e2309b3",
@@ -1159,7 +1079,7 @@
    "student": false,
    "description": "Public Health Community Dietitian $106k - $126k Yellowknife Open until filled Posted 1 week ago",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "bc-0993ceeea168",
@@ -1179,7 +1099,7 @@
    "student": false,
    "description": "Children & Family Development opportunity in Colwood, BC, CA V9C 1R1 Multiple Locations, BC, CA (Primary) Saanichton, BC, CA V8M2A5 Sooke, BC, CA V9Z 0M8 Victoria, BC, CA V9B 6X2",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "bc-fca2e5a4ae9e",
@@ -1199,7 +1119,7 @@
    "student": false,
    "description": "Children & Family Development opportunity in Prince George, BC, CA V2N4P7",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "bc-26c7e2b06eeb",
@@ -1219,7 +1139,7 @@
    "student": false,
    "description": "Public Safety & Sol General opportunity in Williams Lake, BC, CA V2G 5M1",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "bc-51ff1170e1bc",
@@ -1239,7 +1159,7 @@
    "student": false,
    "description": "Ministry of Forests opportunity in Smithers, BC, CA V0J 2N0",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "bc-dc1a0b11beaa",
@@ -1259,27 +1179,7 @@
    "student": false,
    "description": "Public Safety & Sol General opportunity in Richmond, BC, CA V7C 4M9",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
-  },
-  {
-   "id": "alberta-31ff953d5bcb",
-   "title": "Senior Financial Analyst",
-   "employer": "Alberta Public Service",
-   "government": "Provincial",
-   "region": "Alberta",
-   "location": "Edmonton, AB",
-   "salary": "",
-   "posted": "2026-12-22",
-   "closing": "",
-   "url": "https://jobpostings.alberta.ca/job/Edmonton-Senior-Financial-Analyst/609211517/",
-   "direct": true,
-   "source": "alberta",
-   "sourceLabel": "Alberta Public Service",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Senior Financial Analyst in Edmonton, AB",
-   "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "alberta-fdf0f2b04e2e",
@@ -1299,27 +1199,7 @@
    "student": false,
    "description": "William Watson Lodge - Visitor Services Attendant in Peter Lougheed Provincial Park, AB",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
-  },
-  {
-   "id": "alberta-734c57bfaef6",
-   "title": "Policy Advisor-Assessment and Property Tax",
-   "employer": "Alberta Public Service",
-   "government": "Provincial",
-   "region": "Alberta",
-   "location": "Edmonton, AB",
-   "salary": "",
-   "posted": "2026-12-22",
-   "closing": "",
-   "url": "https://jobpostings.alberta.ca/job/Edmonton-Policy-Advisor-Assessment-and-Property-Tax/609219617/",
-   "direct": true,
-   "source": "alberta",
-   "sourceLabel": "Alberta Public Service",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Policy Advisor-Assessment and Property Tax in Edmonton, AB",
-   "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "alberta-2bca788a3a88",
@@ -1339,7 +1219,47 @@
    "student": false,
    "description": "Policy Analyst in Edmonton, AB",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
+  },
+  {
+   "id": "alberta-734c57bfaef6",
+   "title": "Policy Advisor-Assessment and Property Tax",
+   "employer": "Alberta Public Service",
+   "government": "Provincial",
+   "region": "Alberta",
+   "location": "Edmonton, AB",
+   "salary": "",
+   "posted": "2026-12-22",
+   "closing": "",
+   "url": "https://jobpostings.alberta.ca/job/Edmonton-Policy-Advisor-Assessment-and-Property-Tax/609219617/",
+   "direct": true,
+   "source": "alberta",
+   "sourceLabel": "Alberta Public Service",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Policy Advisor-Assessment and Property Tax in Edmonton, AB",
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-25"
+  },
+  {
+   "id": "alberta-31ff953d5bcb",
+   "title": "Senior Financial Analyst",
+   "employer": "Alberta Public Service",
+   "government": "Provincial",
+   "region": "Alberta",
+   "location": "Edmonton, AB",
+   "salary": "",
+   "posted": "2026-12-22",
+   "closing": "",
+   "url": "https://jobpostings.alberta.ca/job/Edmonton-Senior-Financial-Analyst/609211517/",
+   "direct": true,
+   "source": "alberta",
+   "sourceLabel": "Alberta Public Service",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Senior Financial Analyst in Edmonton, AB",
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-1dc9412217b0",
@@ -1359,7 +1279,7 @@
    "student": false,
    "description": "Ad No : 45877 Job Classification(s) : G4 Agrologist 4 Job Type(s) : Regular/full-time Department : Department of Agriculture Location(s) : Carman MB Salary(s) : G4 $88,007.00 - $114,470.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-17 Posted Date : 2026-12-22 Posting Type : Open",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-fcf4d2c046d0",
@@ -1379,7 +1299,7 @@
    "student": false,
    "description": "Ad No : 45809 Job Classification(s) : LP3 Planner 3 Job Type(s) : Regular/full-time Department : Municipal and Northern Relations Location(s) : Winnipeg MB Salary(s) : LP3 $86,168.00 - $107,842.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-10 Posted Date : 2026-12-22 Posting Type : Open",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "jb-nova-scotia-c90ee0f8b85a",
@@ -1402,86 +1322,6 @@
    "lastSeen": "2026-12-24"
   },
   {
-   "id": "gc-jobs-fcb641c734a6",
-   "title": "Open positions — Social Sciences and Humanities Research Council of Canada",
-   "employer": "Social Sciences and Humanities Research Council of Canada",
-   "government": "Federal",
-   "region": "Canada",
-   "location": "Canada-wide",
-   "salary": "",
-   "posted": "",
-   "closing": "2026-12-24",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page2440?fromMenu=true",
-   "direct": false,
-   "source": "gc-jobs",
-   "sourceLabel": "GC Jobs (federal public service)",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Current openings may be available with Social Sciences and Humanities Research Council of Canada in Canada-wide.",
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-24"
-  },
-  {
-   "id": "gc-jobs-2e5f54c305dc",
-   "title": "Open positions — Health Canada",
-   "employer": "Health Canada",
-   "government": "Federal",
-   "region": "Canada",
-   "location": "Canada-wide",
-   "salary": "",
-   "posted": "",
-   "closing": "2026-12-24",
-   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page2440?fromMenu=true",
-   "direct": false,
-   "source": "gc-jobs",
-   "sourceLabel": "GC Jobs (federal public service)",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Current openings may be available with Health Canada in Canada-wide.",
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-24"
-  },
-  {
-   "id": "alberta-c0d7f4db8098",
-   "title": "Curator of Fossil Marine Reptiles",
-   "employer": "Alberta Public Service",
-   "government": "Provincial",
-   "region": "Alberta",
-   "location": "Drumheller, AB",
-   "salary": "",
-   "posted": "2026-12-22",
-   "closing": "",
-   "url": "https://jobpostings.alberta.ca/job/Drumheller-Curator-of-Fossil-Marine-Reptiles/608287417/",
-   "direct": true,
-   "source": "alberta",
-   "sourceLabel": "Alberta Public Service",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Curator of Fossil Marine Reptiles in Drumheller, AB",
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-24"
-  },
-  {
-   "id": "alberta-8b2ea1ceb8ef",
-   "title": "Power Generation and Mechanical Specialist",
-   "employer": "Alberta Public Service",
-   "government": "Provincial",
-   "region": "Alberta",
-   "location": "Edmonton, AB",
-   "salary": "",
-   "posted": "2026-12-22",
-   "closing": "",
-   "url": "https://jobpostings.alberta.ca/job/Edmonton-Power-Generation-and-Mechanical-Specialist/605641517/",
-   "direct": true,
-   "source": "alberta",
-   "sourceLabel": "Alberta Public Service",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Power Generation and Mechanical Specialist in Edmonton, AB",
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-24"
-  },
-  {
    "id": "alberta-233832dd32d6",
    "title": "Irrigation Management Engineer",
    "employer": "Alberta Public Service",
@@ -1499,7 +1339,7 @@
    "student": false,
    "description": "Irrigation Management Engineer in Lethbridge County, AB",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "alberta-a5e1334b326f",
@@ -1519,11 +1359,31 @@
    "student": false,
    "description": "Executive Director, Water Availability and Partnerships in Edmonton, AB",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
-   "id": "alberta-90082ef31bec",
-   "title": "Child and Family Support Coordinator - Red Deer",
+   "id": "alberta-c0d7f4db8098",
+   "title": "Curator of Fossil Marine Reptiles",
+   "employer": "Alberta Public Service",
+   "government": "Provincial",
+   "region": "Alberta",
+   "location": "Drumheller, AB",
+   "salary": "",
+   "posted": "2026-12-22",
+   "closing": "",
+   "url": "https://jobpostings.alberta.ca/job/Drumheller-Curator-of-Fossil-Marine-Reptiles/608287417/",
+   "direct": true,
+   "source": "alberta",
+   "sourceLabel": "Alberta Public Service",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Curator of Fossil Marine Reptiles in Drumheller, AB",
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-25"
+  },
+  {
+   "id": "alberta-8b2ea1ceb8ef",
+   "title": "Power Generation and Mechanical Specialist",
    "employer": "Alberta Public Service",
    "government": "Provincial",
    "region": "Alberta",
@@ -1531,15 +1391,15 @@
    "salary": "",
    "posted": "2026-12-22",
    "closing": "",
-   "url": "https://jobpostings.alberta.ca/job/Edmonton-Child-and-Family-Support-Coordinator-Red-Deer/609200417/",
+   "url": "https://jobpostings.alberta.ca/job/Edmonton-Power-Generation-and-Mechanical-Specialist/605641517/",
    "direct": true,
    "source": "alberta",
    "sourceLabel": "Alberta Public Service",
    "arrangement": "On-site",
    "student": false,
-   "description": "Child and Family Support Coordinator - Red Deer in Edmonton, AB",
+   "description": "Power Generation and Mechanical Specialist in Edmonton, AB",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "alberta-5a47a323ecc2",
@@ -1559,7 +1419,7 @@
    "student": false,
    "description": "Assistant Director, Event Delivery in AB",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "alberta-e77d3ad58646",
@@ -1579,7 +1439,27 @@
    "student": false,
    "description": "Barrister & Solicitor in Calgary, AB",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
+  },
+  {
+   "id": "alberta-90082ef31bec",
+   "title": "Child and Family Support Coordinator - Red Deer",
+   "employer": "Alberta Public Service",
+   "government": "Provincial",
+   "region": "Alberta",
+   "location": "Edmonton, AB",
+   "salary": "",
+   "posted": "2026-12-22",
+   "closing": "",
+   "url": "https://jobpostings.alberta.ca/job/Edmonton-Child-and-Family-Support-Coordinator-Red-Deer/609200417/",
+   "direct": true,
+   "source": "alberta",
+   "sourceLabel": "Alberta Public Service",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Child and Family Support Coordinator - Red Deer in Edmonton, AB",
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-f0d00a15435b",
@@ -1599,7 +1479,7 @@
    "student": false,
    "description": "Ad No : 45642 Job Classification(s) : PM2 Planning and Program Analyst 2 Job Type(s) : Regular/full-time Department : Manitoba Justice Location(s) : The Pas MB, Thompson MB Salary(s) : PM2 $70,149.00 - $90,480.00 per year Plus Remoteness Allowance, if applicable. Equity Adv. Type : Equity preference Closing Date : 2027-01-24 Posted Date : 2026-12-22 Posting Type : Open",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-3779b10878b0",
@@ -1619,7 +1499,7 @@
    "student": false,
    "description": "Ad No : 45897 Job Classification(s) : EX2 Executive Officer 2 Job Type(s) : Regular/full-time Department : Department of Transportation and Infrastructure; Natural Resources and Indigenous Futures Location(s) : Winnipeg MB Salary(s) : EX2 $135,701.00 - $166,322.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-10 Posted Date : 2026-12-22 Posting Type : Open",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "new-brunswick-3b542516ad17",
@@ -1638,86 +1518,6 @@
    "arrangement": "On-site",
    "student": false,
    "description": "Competition 18196 • DTI",
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-24"
-  },
-  {
-   "id": "jb-nova-scotia-97cce48442d4",
-   "title": "general manager - government services",
-   "employer": "Nova Scotia Public Service Commission",
-   "government": "Provincial",
-   "region": "Nova Scotia",
-   "location": "Halifax (NS)",
-   "salary": "$3,929.22 to $4,911.52 biweekly",
-   "posted": "2026-12-22",
-   "closing": "",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50977109",
-   "direct": true,
-   "source": "jb-nova-scotia",
-   "sourceLabel": "Nova Scotia (via Job Bank)",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Nova Scotia Public Service Commission, Halifax (NS)",
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-24"
-  },
-  {
-   "id": "jb-nova-scotia-746d94e95fc7",
-   "title": "supply clerk, ship",
-   "employer": "Nova Scotia Public Service Commission",
-   "government": "Provincial",
-   "region": "Nova Scotia",
-   "location": "Truro (NS)",
-   "salary": "$2,123.03 to $2,348.18 biweekly",
-   "posted": "2026-12-22",
-   "closing": "",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975937",
-   "direct": true,
-   "source": "jb-nova-scotia",
-   "sourceLabel": "Nova Scotia (via Job Bank)",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Nova Scotia Public Service Commission, Truro (NS)",
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-24"
-  },
-  {
-   "id": "jb-nova-scotia-b187756449e6",
-   "title": "CareerBeacon",
-   "employer": "Public Service Commission, Government of Nova Scotia",
-   "government": "Provincial",
-   "region": "Nova Scotia",
-   "location": "Pictou (NS)",
-   "salary": "$23.00 to $45.10 hourly",
-   "posted": "2026-12-22",
-   "closing": "",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975950",
-   "direct": true,
-   "source": "jb-nova-scotia",
-   "sourceLabel": "Nova Scotia (via Job Bank)",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Public Service Commission, Government of Nova Scotia, Pictou (NS)",
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-24"
-  },
-  {
-   "id": "jb-nova-scotia-0c03bb259368",
-   "title": "CareerBeacon",
-   "employer": "Public Service Commission, Government of Nova Scotia",
-   "government": "Provincial",
-   "region": "Nova Scotia",
-   "location": "New Glasgow (NS)",
-   "salary": "$28.85 to $49.76 hourly",
-   "posted": "2026-12-22",
-   "closing": "",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975955",
-   "direct": true,
-   "source": "jb-nova-scotia",
-   "sourceLabel": "Nova Scotia (via Job Bank)",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Public Service Commission, Government of Nova Scotia, New Glasgow (NS)",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-24"
   },
@@ -1802,6 +1602,86 @@
    "lastSeen": "2026-12-23"
   },
   {
+   "id": "jb-nova-scotia-97cce48442d4",
+   "title": "general manager - government services",
+   "employer": "Nova Scotia Public Service Commission",
+   "government": "Provincial",
+   "region": "Nova Scotia",
+   "location": "Halifax (NS)",
+   "salary": "$3,929.22 to $4,911.52 biweekly",
+   "posted": "2026-12-22",
+   "closing": "",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50977109",
+   "direct": true,
+   "source": "jb-nova-scotia",
+   "sourceLabel": "Nova Scotia (via Job Bank)",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Nova Scotia Public Service Commission, Halifax (NS)",
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-24"
+  },
+  {
+   "id": "jb-nova-scotia-746d94e95fc7",
+   "title": "supply clerk, ship",
+   "employer": "Nova Scotia Public Service Commission",
+   "government": "Provincial",
+   "region": "Nova Scotia",
+   "location": "Truro (NS)",
+   "salary": "$2,123.03 to $2,348.18 biweekly",
+   "posted": "2026-12-22",
+   "closing": "",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975937",
+   "direct": true,
+   "source": "jb-nova-scotia",
+   "sourceLabel": "Nova Scotia (via Job Bank)",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Nova Scotia Public Service Commission, Truro (NS)",
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-24"
+  },
+  {
+   "id": "jb-nova-scotia-b187756449e6",
+   "title": "CareerBeacon",
+   "employer": "Public Service Commission, Government of Nova Scotia",
+   "government": "Provincial",
+   "region": "Nova Scotia",
+   "location": "Pictou (NS)",
+   "salary": "$23.00 to $45.10 hourly",
+   "posted": "2026-12-22",
+   "closing": "",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975950",
+   "direct": true,
+   "source": "jb-nova-scotia",
+   "sourceLabel": "Nova Scotia (via Job Bank)",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Public Service Commission, Government of Nova Scotia, Pictou (NS)",
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-24"
+  },
+  {
+   "id": "jb-nova-scotia-0c03bb259368",
+   "title": "CareerBeacon",
+   "employer": "Public Service Commission, Government of Nova Scotia",
+   "government": "Provincial",
+   "region": "Nova Scotia",
+   "location": "New Glasgow (NS)",
+   "salary": "$28.85 to $49.76 hourly",
+   "posted": "2026-12-22",
+   "closing": "",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975955",
+   "direct": true,
+   "source": "jb-nova-scotia",
+   "sourceLabel": "Nova Scotia (via Job Bank)",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Public Service Commission, Government of Nova Scotia, New Glasgow (NS)",
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-24"
+  },
+  {
    "id": "bc-89fc4b88cf83",
    "title": "STO-RE 24R - Area Supervisor (Central Coast, Bella Coola)",
    "employer": "Min of Environment & Parks",
@@ -1819,7 +1699,7 @@
    "student": false,
    "description": "Min of Environment & Parks opportunity in Hagensborg, BC, CA V0T 1H0",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "bc-8a11424543fd",
@@ -1839,7 +1719,7 @@
    "student": false,
    "description": "Destination BC Corp. opportunity in Vancouver, BC, CA V6B 0N8",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "bc-9ba82abce445",
@@ -1859,7 +1739,7 @@
    "student": false,
    "description": "Attorney General opportunity in Multiple Locations, BC, CA (Primary) New Westminster, BC, CA V3M 6H8 Vancouver, BC, CA V6B 0N8",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "alberta-635aadcf459f",
@@ -1879,7 +1759,7 @@
    "student": false,
    "description": "Apprenticeship & Industry Training (AIT) Officer in Calgary, AB",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-1d8c00b2a7c4",
@@ -1899,7 +1779,7 @@
    "student": false,
    "description": "Ad No : 45517 Job Classification(s) : SP4 Social Service Worker 4 Job Type(s) : Regular/full-time Department : Department of Families Location(s) : Winnipeg MB Salary(s) : SP4 $66,139.00 - $94,055.00 per year Equity Adv. Type : Equity preference Closing Date : 2027-01-10 Posted Date : 2026-12-21 Posting Type : Open",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "jb-nova-scotia-76939dd0b937",
@@ -2059,7 +1939,7 @@
    "student": false,
    "description": "Ad No : 45892 Job Classification(s) : SP4 Social Services Worker 4 Job Type(s) : Regular/full-time Department : Department of Families Location(s) : Winnipeg MB Salary(s) : SP4 $66,139.00 - $94,055.00 per year Equity Adv. Type : Equity designated Closing Date : 2027-01-10 Posted Date : 2026-12-21 Posting Type : Open",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-6eab3344d909",
@@ -2079,27 +1959,7 @@
    "student": false,
    "description": "Ad No : 45925 Job Classification(s) : CL3 CLERK 3 Job Type(s) : Regular/full-time Department : Manitoba Advocate for Children and Youth Location(s) : Winnipeg MB Salary(s) : CL3 $48,682.00 - $57,231.00 per year Equity Adv. Type : Equity preference Closing Date : 2027-01-08 Posted Date : 2026-12-21 Posting Type : Open",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-24"
-  },
-  {
-   "id": "jb-nova-scotia-e8f71061e801",
-   "title": "financial accountant",
-   "employer": "Nova Scotia Public Service Commission",
-   "government": "Provincial",
-   "region": "Nova Scotia",
-   "location": "Halifax (NS)",
-   "salary": "$3,929.22 to $4,911.52 biweekly",
-   "posted": "2026-12-21",
-   "closing": "",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50969351",
-   "direct": true,
-   "source": "jb-nova-scotia",
-   "sourceLabel": "Nova Scotia (via Job Bank)",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Nova Scotia Public Service Commission, Halifax (NS)",
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "saskatchewan-214665172db1",
@@ -2302,6 +2162,26 @@
    "lastSeen": "2026-12-22"
   },
   {
+   "id": "jb-nova-scotia-e8f71061e801",
+   "title": "financial accountant",
+   "employer": "Nova Scotia Public Service Commission",
+   "government": "Provincial",
+   "region": "Nova Scotia",
+   "location": "Halifax (NS)",
+   "salary": "$3,929.22 to $4,911.52 biweekly",
+   "posted": "2026-12-21",
+   "closing": "",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50969351",
+   "direct": true,
+   "source": "jb-nova-scotia",
+   "sourceLabel": "Nova Scotia (via Job Bank)",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Nova Scotia Public Service Commission, Halifax (NS)",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-24"
+  },
+  {
    "id": "new-brunswick-af1161f39b54",
    "title": "Assistant Deputy Minister",
    "employer": "Government of New Brunswick — EECD",
@@ -2399,7 +2279,7 @@
    "student": false,
    "description": "Ad No : 45880 Job Classification(s) : SP4 Social Services Worker Job Type(s) : Regular/full-time Department : Manitoba Justice Location(s) : Thompson MB Salary(s) : SP4 $66,139.00 - $94,055.00 Plus Remoteness Allowance and The Northern Premium (if applicable) Equity Adv. Type : Regular Closing Date : 2027-01-15 Posted Date : 2026-12-18 Posting Type : Open",
    "firstSeen": "2026-12-19",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-a5269dc6a469",
@@ -2419,7 +2299,7 @@
    "student": false,
    "description": "Ad No : 45879 Job Classification(s) : SP4 Social Services Worker Job Type(s) : Regular/full-time Department : Manitoba Justice Location(s) : Winnipeg MB Salary(s) : SP4 $66,139.00 - $94,055.00 per year Plus Remoteness Allowance, if applicable. Equity Adv. Type : Regular Closing Date : 2027-01-15 Posted Date : 2026-12-18 Posting Type : Open",
    "firstSeen": "2026-12-19",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-d563135397e4",
@@ -2439,7 +2319,7 @@
    "student": false,
    "description": "Ad No : 45894 Job Classification(s) : CL4 Clerk 4 Job Type(s) : Regular/full-time Department : Department of Labour and Immigration Location(s) : Winnipeg MB Salary(s) : CL4 $57,137.00 - $66,725.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-04 Posted Date : 2026-12-18 Posting Type : Open",
    "firstSeen": "2026-12-19",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-014a924765f7",
@@ -2459,7 +2339,7 @@
    "student": false,
    "description": "Ad No : 45917 Job Classification(s) : MB3 Management Analyst 3 Job Type(s) : Regular/full-time Department : Public Service Delivery Location(s) : Winnipeg MB Salary(s) : MB3 $83,331.00 - $108,504.00 Equity Adv. Type : Regular Closing Date : 2027-01-03 Posted Date : 2026-12-18 Posting Type : Open",
    "firstSeen": "2026-12-19",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-6407b3d970b0",
@@ -2479,7 +2359,7 @@
    "student": false,
    "description": "Ad No : 45698 Job Classification(s) : CL4 Clerk 4 Job Type(s) : Regular/full-time Department : Department of Families Location(s) : Winnipeg MB Salary(s) : CL4 $57,137.00 - $66,725.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-04 Posted Date : 2026-12-18 Posting Type : Open",
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "new-brunswick-88e658631f37",
@@ -2639,7 +2519,7 @@
    "student": false,
    "description": "BC Rep for Children & Youth opportunity in Abbotsford, BC, CA V2S 1H4 Campbell River, BC, CA V9W 6Y7 Cranbrook, BC, CA V1C 7G5 Fort Nelson, BC, CA V0C 1R0 Hope, BC, CA V0X 1L0 Kamloops, BC, CA V2H 1B7 Kelowna, BC, CA V1Z 2S9 Multiple Locations, BC, CA (Primary) Nanaimo, BC, CA V9T 6L8 Prince George, BC, CA V2N4P7 Smithers, BC, CA V0J 2N0 Surrey, BC, CA V4P 1M5 Vancouver, BC, CA V6B 0N8 Victoria, BC, CA V9B 6X2 Williams Lake, BC, CA V2G 5M1",
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "bc-a6decbfac88a",
@@ -2659,7 +2539,7 @@
    "student": false,
    "description": "Attorney General opportunity in Victoria, BC, CA V9B 6X2",
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "bc-e25cae0481c8",
@@ -2679,7 +2559,7 @@
    "student": false,
    "description": "Other Public Sector opportunity in Victoria, BC, CA V9B 6X2",
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "bc-b56f53332e2e",
@@ -2699,7 +2579,7 @@
    "student": false,
    "description": "Other Public Sector opportunity in Victoria, BC, CA V9B 6X2",
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "bc-9628b5b99ea9",
@@ -2719,7 +2599,7 @@
    "student": false,
    "description": "Other Public Sector opportunity in Victoria, BC, CA V9B 6X2",
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-c03d9038effc",
@@ -2739,7 +2619,7 @@
    "student": false,
    "description": "Ad No : 45563 Job Classification(s) : ATC Apprenticeship Training Coordinator Job Type(s) : Regular/full-time Department : Business, Mining, Trade and Job Creation Location(s) : Winnipeg MB Salary(s) : ATC $62,300.00 - $81,213.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-03 Posted Date : 2026-12-17 Posting Type : Open",
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-6a1912fceddd",
@@ -2759,7 +2639,7 @@
    "student": false,
    "description": "Numéro de l´annonce : 45563 Classification(s) : ATC Coordonnatrice ou coordonnateur bilingue de la formation des apprentis Type d´emploi(s) : Régulier et à temps plein Ministère : Affaires, Mines, Commerce et la Création d¿emplois Lieu(s) : Winnipeg (Manitoba) Salaire(s) : ATC 62 300,00 $ - 81 213,00 $ par année Type d´annonce tenant compte de l´équité en matière d´emploi : Ordinaire Date de clôture : 2027-01-03 Date d´affichage : 2026-12-17 Type de publication : Ouverte",
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "jb-ontario-60c9b5f45539",
@@ -2819,7 +2699,7 @@
    "student": false,
    "description": "Ministry of Forests opportunity in Castlegar, BC, CA V1N 4P5",
    "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-939e08d7f841",
@@ -2839,7 +2719,7 @@
    "student": false,
    "description": "Ad No : 45909 Job Classification(s) : CL5 Clerk 5 Job Type(s) : Regular/full-time Department : Municipal and Northern Relations Location(s) : Winnipeg MB Salary(s) : CL5 $57,666.00 - $68,522.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-03 Posted Date : 2026-12-17 Posting Type : Open",
    "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "new-brunswick-ac42deff1178",
@@ -2939,7 +2819,7 @@
    "student": false,
    "description": "Ad No : 45898 Job Classification(s) : SP4 Social Services Worker 4 Job Type(s) : Regular/full-time Department : Business, Mining, Trade and Job Creation Location(s) : Winnipeg MB Salary(s) : SP4 $66,139.00 - $94,055.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-08 Posted Date : 2026-12-16 Posting Type : Open",
    "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "jb-ontario-17ecb3f4fc21",
@@ -2979,7 +2859,7 @@
    "student": false,
    "description": "Ad No : 45839 Job Classification(s) : BL3 Biologist 3 Job Type(s) : Regular/full-time Department : Natural Resources and Indigenous Futures Location(s) : Winnipeg MB Salary(s) : BL3 $85,211.00 - $110,379.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-17 Posted Date : 2026-12-16 Posting Type : Open",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "new-brunswick-87245468fe96",
@@ -3219,7 +3099,7 @@
    "student": false,
    "description": "Ad No : 45906 Job Classification(s) : RO4 Resource Officer 4 Job Type(s) : Regular/full-time Department : Environment and Climate Change Location(s) : Falcon Lake MB, South Whiteshell MB Salary(s) : RO4 $79,263.00 - $96,856.00 per year Equity Adv. Type : Regular Closing Date : 2026-12-30 Posted Date : 2026-12-15 Posting Type : Open",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-2eb7fa852bd2",
@@ -3239,7 +3119,7 @@
    "student": false,
    "description": "Ad No : 45890 Job Classification(s) : IC2 Economic Development Consultant Job Type(s) : Regular/full-time Department : Municipal and Northern Relations Location(s) : Dauphin MB Salary(s) : IC2 $77,090.00 - $99,331.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-01 Posted Date : 2026-12-15 Posting Type : Open",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-2954f5c29787",
@@ -3259,7 +3139,7 @@
    "student": false,
    "description": "Ad No : 45891 Job Classification(s) : AY3 Administrative Secretary 3 Job Type(s) : Term/full-time Department : Manitoba Justice Location(s) : Milner Ridge MB Salary(s) : AY3 $1,861.80 - $2,182.25 bi-weekly Equity Adv. Type : Regular Closing Date : 2026-12-28 Posted Date : 2026-12-15 Posting Type : Open",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-7f5fe5a17cb0",
@@ -3279,7 +3159,7 @@
    "student": false,
    "description": "Ad No : 45883 Job Classification(s) : LP5 Planner 5 Job Type(s) : Term/full-time Department : Municipal and Northern Relations Location(s) : Winnipeg MB Salary(s) : LP5 $91,274.00 - $114,935.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-11 Posted Date : 2026-12-15 Posting Type : Open",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-af1e0eb95a09",
@@ -3299,7 +3179,7 @@
    "student": false,
    "description": "Ad No : 45912 Job Classification(s) : RS1 Resource Technician 1 Job Type(s) : Departmental; Seasonal Department : Environment and Climate Change Location(s) : Various locations throughout rural MB and various locations throughout northern MB Salary(s) : RS1 $1,810.40 - $2,180.80 bi-weekly Plus Remoteness Allowance, if applicable. Equity Adv. Type : Regular Closing Date : 2027-01-22 Posted Date : 2026-12-15 Posting Type : Open",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-b8b009caa667",
@@ -3319,7 +3199,7 @@
    "student": false,
    "description": "Ad No : 45913 Job Classification(s) : RS2 Resource Technician 2 Job Type(s) : Departmental; Seasonal Department : Environment and Climate Change Location(s) : Various locations throughout rural MB and various locations throughout northern MB Salary(s) : RS2 $1,988.00 - $2,417.60 bi-weekly Plus Remoteness Allowance, if applicable. Equity Adv. Type : Regular Closing Date : 2027-01-22 Posted Date : 2026-12-15 Posting Type : Open",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "jb-ontario-c75b8c6936c9",
@@ -3579,7 +3459,7 @@
    "student": false,
    "description": "Ad No : 45902 Job Classification(s) : CL5 Clerk 5 Job Type(s) : Regular/full-time Department : Public Service Delivery Location(s) : Portage la Prairie MB Salary(s) : CL5 $57,666.00 - $68,522.00 per year Equity Adv. Type : Regular Closing Date : 2026-12-28 Posted Date : 2026-12-14 Posting Type : Closed",
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-23bdd847d8df",
@@ -3599,7 +3479,7 @@
    "student": false,
    "description": "Ad No : 45882 Job Classification(s) : CL4 Clerk 4 Job Type(s) : Regular/full-time Department : Manitoba Justice Location(s) : Winnipeg MB Salary(s) : CL4 $57,137.00 - $66,725.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-08 Posted Date : 2026-12-14 Posting Type : Open",
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-5812dffacf83",
@@ -3619,7 +3499,7 @@
    "student": false,
    "description": "Ad No : 45910 Job Classification(s) : XO4 Administrative Officer 4 Job Type(s) : Regular/full-time Department : Manitoba Justice Location(s) : Winnipeg MB Salary(s) : XO4 $77,090.00 - $99,331.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-06 Posted Date : 2026-12-14 Posting Type : Open",
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-b14875a44a24",
@@ -3639,7 +3519,7 @@
    "student": false,
    "description": "Ad No : 45551 Job Classification(s) : TE3 Technical Engineering Officer 3 Job Type(s) : Regular/full-time Department : Department of Transportation and Infrastructure Location(s) : Winnipeg MB Salary(s) : TE3 $81,204.00 - $100,884.00 per year Equity Adv. Type : Regular Closing Date : 2026-12-31 Posted Date : 2026-12-14 Posting Type : Closed",
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-1a198c51fbbe",
@@ -3659,7 +3539,7 @@
    "student": false,
    "description": "Ad No : 45888 Job Classification(s) : CL4 Clerk 4 Job Type(s) : Regular/full-time Department : Advanced Education and Training Location(s) : Winnipeg MB Salary(s) : CL4 $57,137.00 - $66,725.00 per year Equity Adv. Type : Regular Closing Date : 2026-12-28 Posted Date : 2026-12-14 Posting Type : Open",
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-6ab594a47ade",
@@ -3679,7 +3559,7 @@
    "student": false,
    "description": "Ad No : 45907 Job Classification(s) : AF3 Assistant Fire Commissioner 3 Job Type(s) : Regular/full-time Department : Municipal and Northern Relations Location(s) : Brandon MB Salary(s) : AF3 $72,324.00 - $94,452.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-17 Posted Date : 2026-12-14 Posting Type : Open",
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-7a289bfc04dd",
@@ -3699,7 +3579,7 @@
    "student": false,
    "description": "Ad No : 45904 Job Classification(s) : PS3 Property Appraiser 3 Job Type(s) : Regular/full-time Department : Public Service Delivery Location(s) : Portage la Prairie MB Salary(s) : PS3 $71,889.00 - $88,400.00 per year Equity Adv. Type : Regular Closing Date : 2026-12-27 Posted Date : 2026-12-14 Posting Type : Open",
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-6c57a6c051a0",
@@ -3719,7 +3599,7 @@
    "student": false,
    "description": "Ad No : 45901 Job Classification(s) : SF1 Senior Officer 1 Job Type(s) : Regular/full-time Department : The Office of the Seniors' Advocate Location(s) : Winnipeg MB Salary(s) : SF1 $105,232.00 - $132,505.00 per year Equity Adv. Type : Equity preference Closing Date : 2027-09-01 Posted Date : 2026-12-14 Posting Type : Open",
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "jb-ontario-813b575e0f14",
@@ -3899,7 +3779,7 @@
    "student": false,
    "description": "Ad No : 45625 Job Classification(s) : CL3 District Clerk Job Type(s) : Regular/full-time Department : Various Departments Location(s) : The Pas MB Salary(s) : CL3 $48,682.00 - $57,231.00 per year Equity Adv. Type : Regular Closing Date : 2026-12-31 Posted Date : 2026-12-11 Posting Type : Open",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-493687b85355",
@@ -3919,7 +3799,7 @@
    "student": false,
    "description": "Ad No : 45324 Job Classification(s) : AWS Assistant Works Supervisor Job Type(s) : Regular/full-time Department : Department of Transportation and Infrastructure Location(s) : Morden MB, Sanford MB, Stony Mountain MB Salary(s) : AWS $56,056.00 - $66,198.00 per year Equity Adv. Type : Regular Closing Date : 2026-12-27 Posted Date : 2026-12-11 Posting Type : Open",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-e0d75598b4c7",
@@ -3939,7 +3819,7 @@
    "student": false,
    "description": "Ad No : 45853 Job Classification(s) : EG3 Structures Maintenance Engineer Job Type(s) : Regular/full-time Department : Department of Transportation and Infrastructure Location(s) : Winnipeg MB Salary(s) : EG3 $88,116.00 - $115,275.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-10 Posted Date : 2026-12-11 Posting Type : Open",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-64257d13e216",
@@ -3959,7 +3839,7 @@
    "student": false,
    "description": "Ad No : 45647 Job Classification(s) : CL3 Clerk 3 Job Type(s) : Casual Department : Public Service Delivery Location(s) : Winnipeg MB Salary(s) : CL3 $1,866.15 - $2,193.85 bi-weekly Equity Adv. Type : Regular Closing Date : 2026-12-28 Posted Date : 2026-12-11 Posting Type : Open",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-a0ea30a2515d",
@@ -3979,7 +3859,7 @@
    "student": false,
    "description": "Ad No : 45895 Job Classification(s) : PB3 Probation Officer Job Type(s) : Regular/full-time Department : Manitoba Justice Location(s) : Thompson MB Salary(s) : PB3 $66,101.00 - $94,036.00 per year Equity Adv. Type : Regular Closing Date : 2026-12-27 Posted Date : 2026-12-10 Posting Type : Open",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-8e2ed85def59",
@@ -3999,7 +3879,7 @@
    "student": false,
    "description": "Ad No : 45784 Job Classification(s) : EX3 Executive Officer 3 Job Type(s) : Regular/full-time Department : Department of Transportation and Infrastructure Location(s) : Winnipeg MB Salary(s) : EX3 $140,505.00 - $172,639.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-10 Posted Date : 2026-12-10 Posting Type : Open",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "new-brunswick-1e0cfd8c4c1b",
@@ -4059,7 +3939,7 @@
    "student": false,
    "description": "Ad No : 45863 Job Classification(s) : IC4 Economic Development Consultant 4 Job Type(s) : Regular/full-time Department : Department of Agriculture Location(s) : Winnipeg MB Salary(s) : IC4 $89,516.00 - $122,462.00 per year Equity Adv. Type : Regular Closing Date : 2026-12-28 Posted Date : 2026-12-09 Posting Type : Open",
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-3feed14fe5c4",
@@ -4079,7 +3959,7 @@
    "student": false,
    "description": "Ad No : 45842 Job Classification(s) : CHN Indigenous Spiritual Care Provider Job Type(s) : Regular/full-time Department : Housing, Addictions and Homelessness Location(s) : Winnipeg MB Salary(s) : CHN $70,149.00 - $90,480.00 per year Equity Adv. Type : Equity designated Closing Date : 2027-01-15 Posted Date : 2026-12-09 Posting Type : Open",
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-7d499ecca690",
@@ -4099,7 +3979,7 @@
    "student": false,
    "description": "Ad No : 45155 Job Classification(s) : MM3 Maintenance Tradesperson 3 Job Type(s) : Regular/full-time Department : Public Service Delivery Location(s) : Brandon MB Salary(s) : MM3 $72,981.00 - $88,633.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-03 Posted Date : 2026-12-09 Posting Type : Open",
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-5338affddbbc",
@@ -4119,7 +3999,7 @@
    "student": false,
    "description": "Ad No : 45893 Job Classification(s) : FR4 Fire Ranger 4 Job Type(s) : Departmental; Seasonal Department : Natural Resources and Indigenous Futures Location(s) : Paint Lake Provincial Park MB, Wekusko Falls Provincial Park MB Salary(s) : FR4 $2,007.20 - $2,201.60 bi-weekly Plus Remoteness Allowance and Qualification Pay, if applicable. Equity Adv. Type : Regular Closing Date : 2027-01-29 Posted Date : 2026-12-09 Posting Type : Open",
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "jb-ontario-19fe04a0c1cc",
@@ -4159,7 +4039,7 @@
    "student": false,
    "description": "Ad No : 45712 Job Classification(s) : SP1 Financial Worker 1 Job Type(s) : Regular/full-time Department : Department of Families Location(s) : Brandon MB Salary(s) : SP1 $52,295.00 - $62,508.00 per year Equity Adv. Type : Equity preference Closing Date : 2027-01-08 Posted Date : 2026-12-08 Posting Type : Open",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-c5bf18358353",
@@ -4179,7 +4059,7 @@
    "student": false,
    "description": "Ad No : 45850 Job Classification(s) : . . Job Type(s) : Regular/full-time Department : Department of Finance Location(s) : Winnipeg MB Salary(s) : . $71,737.00 - $98,443.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-10 Posted Date : 2026-12-08 Posting Type : Open",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "new-brunswick-84dcacffaac0",
@@ -4219,7 +4099,7 @@
    "student": false,
    "description": "Ad No : 45743 Job Classification(s) : TF3 Teacher of Deaf 3 Job Type(s) : Regular/full-time Department : Department of Education and Early Childhood Learning Location(s) : Winnipeg MB Salary(s) : TF3 $81,232.00 - $104,797.00 per year Equity Adv. Type : Regular Closing Date : 2026-12-29 Posted Date : 2026-12-04 Posting Type : Open",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-a15d678e779c",
@@ -4239,7 +4119,7 @@
    "student": false,
    "description": "Ad No : 45808 Job Classification(s) : LE2 Senior Legal Officer 2 Job Type(s) : Regular/full-time Department : Department of Finance Location(s) : Winnipeg MB Salary(s) : LE2 $174,946.00 - $196,923.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-03 Posted Date : 2026-12-04 Posting Type : Open",
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-edb100099296",
@@ -4259,7 +4139,7 @@
    "student": false,
    "description": "Ad No : 45737 Job Classification(s) : BA3 Business Analyst 3 Job Type(s) : Regular/full-time Department : Department of Transportation and Infrastructure Location(s) : Winnipeg MB Salary(s) : BA3 $83,331.00 - $108,504.00 per year Equity Adv. Type : Regular Closing Date : 2026-12-26 Posted Date : 2026-12-04 Posting Type : Open",
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "new-brunswick-d3ca66a02b95",
@@ -4299,7 +4179,7 @@
    "student": false,
    "description": "Ad No : 45851 Job Classification(s) : NN2 Nurse 2 Job Type(s) : Term/full-time Department : Manitoba Justice Location(s) : Winnipeg MB Salary(s) : NN2 $89,927.00 - $110,589.00 per year Plus Qualification Pay, if applicable Equity Adv. Type : Regular Closing Date : 2027-01-03 Posted Date : 2026-12-02 Posting Type : Open",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-db2b8ca72ced",
@@ -4319,7 +4199,7 @@
    "student": false,
    "description": "Ad No : 45176 Job Classification(s) : MM3 Maintenance Tradesperson 3 Job Type(s) : Seasonal Department : Department of Transportation and Infrastructure Location(s) : York Landing MB Salary(s) : MM3 $2,797.60 - $3,397.60 Plus Remoteness Allowance, if applicable. Equity Adv. Type : Regular Closing Date : 2026-12-31 Posted Date : 2026-12-02 Posting Type : Open",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-90daa5cfda4e",
@@ -4339,7 +4219,7 @@
    "student": false,
    "description": "Ad No : 45717 Job Classification(s) : AN1 Audit Accountant 1 Job Type(s) : Regular/full-time Department : Manitoba Finance Location(s) : Winnipeg MB Salary(s) : AN1 $64,418.00 - $79,208.00 per year Equity Adv. Type : Equity preference Closing Date : 2026-12-31 Posted Date : 2026-12-01 Posting Type : Open",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-b90fa1e98a83",
@@ -4359,7 +4239,7 @@
    "student": false,
    "description": "Ad No : 42778 Job Classification(s) : LAB Labourer; OR1-4 Operator 1-4 Job Type(s) : Regular/full-time Department : Department of Transportation and Infrastructure Location(s) : Gillam MB, Grand Rapids MB, Norway House MB, Lynn Lake MB, Snow Lake MB, The Pas MB, Thompson MB, Wabowden MB Salary(s) : LAB $42,365.00 - $46,518.00 per year ; OR1-4 $48,647.00 - $59,562.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-03 Posted Date : 2026-12-01 Posting Type : Open",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-c73cb83f3148",
@@ -4379,7 +4259,7 @@
    "student": false,
    "description": "Ad No : 42783 Job Classification(s) : LAB Labourer; OR1-4 Operator 1-4 Job Type(s) : Regular/full-time Department : Department of Transportation and Infrastructure Location(s) : Altona MB, Dominion City MB, Morris MB, Morden MB, Sanford MB, Carman MB Salary(s) : LAB $42,365.00 - $46,518.00 per year ; OR1-4 $48,647.00 - $59,562.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-03 Posted Date : 2026-12-01 Posting Type : Open",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-b64a7a63ff82",
@@ -4399,7 +4279,7 @@
    "student": false,
    "description": "Ad No : 42779 Job Classification(s) : LAB Labourer; OR1-4 Operator 1-4 Job Type(s) : Regular/full-time Department : Department of Transportation and Infrastructure Location(s) : Ashern MB, Cowan MB, Dauphin MB, Eriksdale MB, Gypsumville MB, Swan River MB, Warren MB, Winnipegosis MB Salary(s) : LAB $42,365.00 - $46,518.00 per year ; OR1-4 $48,647.00 - $59,562.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-03 Posted Date : 2026-12-01 Posting Type : Open",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-de20c5a488d7",
@@ -4419,7 +4299,7 @@
    "student": false,
    "description": "Ad No : 42780 Job Classification(s) : LAB Labourer; OR1-4 Operator 1-4 Job Type(s) : Regular/full-time Department : Department of Transportation and Infrastructure Location(s) : Birtle MB, Minnedosa MB, Russell MB, Shoal Lake MB, Virden MB, Brandon MB Salary(s) : LAB $42,365.00 - $46,518.00 per year ; OR1-4 $48,647.00 - $59,562.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-03 Posted Date : 2026-12-01 Posting Type : Open",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-eba467876193",
@@ -4439,7 +4319,7 @@
    "student": false,
    "description": "Ad No : 42782 Job Classification(s) : LAB Labourer; OR1-4 Operator 1-4 Job Type(s) : Regular/full-time Department : Department of Transportation and Infrastructure Location(s) : East St. Paul MB, Headingley MB, St. Norbert MB Salary(s) : LAB $42,365.00 - $46,518.00 per year ; OR1-4 $48,647.00 - $59,562.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-03 Posted Date : 2026-12-01 Posting Type : Open",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-1c3cbd6a6bea",
@@ -4459,7 +4339,7 @@
    "student": false,
    "description": "Ad No : 42781 Job Classification(s) : LAB Labourer; OR1-4 Operator 1-4 Job Type(s) : Regular/full-time Department : Department of Transportation and Infrastructure Location(s) : Manitou MB, Killarney MB, Souris MB Salary(s) : LAB $42,365.00 - $46,518.00 per year ; OR1-4 $48,647.00 - $59,562.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-03 Posted Date : 2026-12-01 Posting Type : Open",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-89e9dc411017",
@@ -4479,7 +4359,7 @@
    "student": false,
    "description": "Ad No : 44576 Job Classification(s) : LAB Labourer; OR1-4 Operator 1-4 Job Type(s) : Regular/full-time Department : Department of Transportation and Infrastructure Location(s) : Lorette MB, Lac du Bonnet MB Salary(s) : LAB $42,365.00 - $46,518.00 per year ; OR1-4 $48,647.00 - $59,562.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-03 Posted Date : 2026-12-01 Posting Type : Open",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-46e30f293a78",
@@ -4499,7 +4379,7 @@
    "student": false,
    "description": "Ad No : 45734 Job Classification(s) : EG3 Engineer 3 Job Type(s) : Regular/full-time Department : Department of Transportation and Infrastructure Location(s) : Winnipeg MB Salary(s) : EG3 $88,116.00 - $115,275.00 per year Equity Adv. Type : Regular Closing Date : 2027-01-01 Posted Date : 2026-12-01 Posting Type : Open",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "new-brunswick-4744f935d07e",
@@ -4579,7 +4459,7 @@
    "student": false,
    "description": "Ad No : 45087 Job Classification(s) : XO4 Administrative Officer 4 Job Type(s) : Regular/full-time Department : Natural Resources and Indigenous Futures Location(s) : Thompson MB Salary(s) : XO4 $77,090.00 - $99,331.00 per year Plus Remoteness Allowance, if applicable. Equity Adv. Type : Regular Closing Date : 2026-12-30 Posted Date : 2026-11-30 Posting Type : Open",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-e46056a8ac6f",
@@ -4599,7 +4479,7 @@
    "student": false,
    "description": "Ad No : 54321 Job Classification(s) : . . Job Type(s) : Regular/full-time Department : Manitoba Crown-Indigenous Corporation (MCIC) Location(s) : Winnipeg MB Equity Adv. Type : Equity preference Closing Date : 2027-01-03 Posted Date : 2026-11-25 Posting Type : Open",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "new-brunswick-223c6f5ca59b",
@@ -4779,7 +4659,7 @@
    "student": false,
    "description": "Ad No : 45766 Job Classification(s) : FR2 Fire Ranger 2 Job Type(s) : Departmental; Seasonal Department : Natural Resources and Indigenous Futures Location(s) : Bissett MB, Cranberry Portage MB, Grand Rapids MB, Norway House MB, The Pas MB, Lac du Bonnet MB, Swan River MB, Interlake Region MB, Paint Lake Provincial Park MB, Marchand MB, Wekusko Falls Provincial Park MB Salary(s) : FR2 $1,794.40 - $1,965.60 bi-weekly Plus Remoteness Allowance and Qualification Pay, if applicable. Equity Adv. Type : Regular Closing Date : 2027-01-10 Posted Date : 2026-11-06 Posting Type : Open",
    "firstSeen": "2026-11-15",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-e5be43578df9",
@@ -4799,7 +4679,7 @@
    "student": false,
    "description": "Ad No : 45765 Job Classification(s) : FR3 Fire Ranger 3 Job Type(s) : Departmental Department : Natural Resources and Indigenous Futures Location(s) : Various rural locations MB Salary(s) : FR3 $1,888.80 - $2,056.00 bi-weekly Plus Remoteness Allowance, if applicable. Equity Adv. Type : Regular Closing Date : 2027-01-15 Posted Date : 2026-10-23 Posting Type : Open",
    "firstSeen": "2026-11-15",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   },
   {
    "id": "manitoba-6bddd9ad9a35",
@@ -4819,7 +4699,7 @@
    "student": false,
    "description": "Ad No : 45648 Job Classification(s) : PY3 Psychologist 3 Job Type(s) : Regular/full-time Department : Department of Families Location(s) : Winnipeg MB Salary(s) : PY3 $103,927.00 - $134,415.00 per year Equity Adv. Type : Regular Closing Date : 2026-12-30 Posted Date : 2026-09-03 Posting Type : Open",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-24"
+   "lastSeen": "2026-12-25"
   }
  ],
  "sources": [
@@ -4829,9 +4709,11 @@
    "government": "Federal",
    "region": "Canada",
    "portalUrl": "https://www.jobbank.gc.ca/jobsearch/jobsearch?empl=Government+of+Canada&sort=D&page=1",
-   "status": "ok",
-   "count": 3,
-   "lastOk": "2026-12-24"
+   "status": "unavailable",
+   "count": 0,
+   "error": "HTTP Error 500: Internal Server Error",
+   "lastOk": "2026-12-24",
+   "carried": 3
   },
   {
    "key": "gc-jobs",
@@ -4840,8 +4722,8 @@
    "region": "Canada",
    "portalUrl": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page2440?fromMenu=true",
    "status": "ok",
-   "count": 10,
-   "lastOk": "2026-12-24"
+   "count": 4,
+   "lastOk": "2026-12-25"
   },
   {
    "key": "alberta",
@@ -4851,7 +4733,7 @@
    "portalUrl": "https://jobpostings.alberta.ca/search/?q=",
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-24"
+   "lastOk": "2026-12-25"
   },
   {
    "key": "bc",
@@ -4861,7 +4743,7 @@
    "portalUrl": "https://bcpublicservice.hua.hrsmart.com/hr/ats/JobSearch/viewAll",
    "status": "ok",
    "count": 18,
-   "lastOk": "2026-12-24"
+   "lastOk": "2026-12-25"
   },
   {
    "key": "new-brunswick",
@@ -4869,9 +4751,10 @@
    "government": "Provincial",
    "region": "New Brunswick",
    "portalUrl": "https://www.ere.gnb.ca/competition.aspx?culture=en-CA",
-   "status": "ok",
-   "count": 50,
-   "lastOk": "2026-12-24"
+   "status": "no_listings_parsed",
+   "count": 0,
+   "lastOk": "2026-12-24",
+   "carried": 50
   },
   {
    "key": "newfoundland",
@@ -4922,7 +4805,7 @@
    "portalUrl": "https://jobsearch.gov.mb.ca/rss/newJobPostingsFeed.rss",
    "status": "ok",
    "count": 68,
-   "lastOk": "2026-12-24"
+   "lastOk": "2026-12-25"
   },
   {
    "key": "jb-new-brunswick",
@@ -4932,7 +4815,7 @@
    "portalUrl": "https://www.jobbank.gc.ca/jobsearch/jobsearch?empl=Government+of+New+Brunswick&sort=D&page=1",
    "status": "unavailable",
    "count": 0,
-   "error": "The read operation timed out",
+   "error": "HTTP Error 500: Internal Server Error",
    "lastOk": ""
   },
   {
@@ -4952,9 +4835,11 @@
    "government": "Provincial",
    "region": "Nova Scotia",
    "portalUrl": "https://www.jobbank.gc.ca/jobsearch/jobsearch?empl=Government+of+Nova+Scotia&sort=D&page=1",
-   "status": "ok",
-   "count": 25,
-   "lastOk": "2026-12-24"
+   "status": "unavailable",
+   "count": 0,
+   "error": "HTTP Error 500: Internal Server Error",
+   "lastOk": "2026-12-24",
+   "carried": 17
   },
   {
    "key": "ontario-gojobs",
@@ -5015,7 +4900,7 @@
    "government": "Territorial",
    "region": "Yukon",
    "portalUrl": "https://yukon.ca/en/employment",
-   "status": "blocked_or_challenge",
+   "status": "no_listings_parsed",
    "count": 0,
    "lastOk": ""
   },
@@ -5027,7 +4912,7 @@
    "portalUrl": "https://www.gov.nt.ca/careers/en/search/job",
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-24"
+   "lastOk": "2026-12-25"
   },
   {
    "key": "jb-nunavut",
@@ -5037,7 +4922,7 @@
    "portalUrl": "https://www.jobbank.gc.ca/jobsearch/jobsearch?empl=Government+of+Nunavut&sort=D&page=1",
    "status": "unavailable",
    "count": 0,
-   "error": "HTTP Error 500: Internal Server Error",
+   "error": "The read operation timed out",
    "lastOk": ""
   },
   {
@@ -5048,7 +4933,7 @@
    "portalUrl": "https://www.jobbank.gc.ca/jobsearch/jobsearch?empl=Government+of+Yukon&sort=D&page=1",
    "status": "unavailable",
    "count": 0,
-   "error": "HTTP Error 500: Internal Server Error",
+   "error": "The read operation timed out",
    "lastOk": ""
   }
  ]
