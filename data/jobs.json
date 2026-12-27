@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T02:41:55+00:00",
+ "generatedAt": "2026-12-27T17:24:50+00:00",
  "jobs": [
   {
    "id": "alberta-26bc4863c7a9",
@@ -22,8 +22,8 @@
    "lastSeen": "2026-12-27"
   },
   {
-   "id": "nwt-fe95641a98c7",
-   "title": "Clinical Educator - 9 Month Term $111k - $132k Yellowknife Open until filled Posted 8 hours ago",
+   "id": "nwt-e39d680f67c9",
+   "title": "Clinical Educator - 9 Month Term $111k - $132k Yellowknife Open until filled Posted 22 hours ago",
    "employer": "Government of the Northwest Territories",
    "government": "Territorial",
    "region": "Northwest Territories",
@@ -37,7 +37,7 @@
    "sourceLabel": "Government of the Northwest Territories",
    "arrangement": "On-site",
    "student": false,
-   "description": "Clinical Educator - 9 Month Term $111k - $132k Yellowknife Open until filled Posted 8 hours ago",
+   "description": "Clinical Educator - 9 Month Term $111k - $132k Yellowknife Open until filled Posted 22 hours ago",
    "firstSeen": "2026-12-27",
    "lastSeen": "2026-12-27"
   },
@@ -58,6 +58,66 @@
    "arrangement": "On-site",
    "student": false,
    "description": "Quality Specialist, Child and Family Services and Adoptions Services $116k - $138k Yellowknife Closes: Jan 6, 2027 Posted 4 days ago",
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27"
+  },
+  {
+   "id": "nwt-cda24d4f6fd1",
+   "title": "Seasonal Parks and Tourism Officer I $84k - $101k Yellowknife Closes: Jan 4, 2027 Posted 5 days ago",
+   "employer": "Government of the Northwest Territories",
+   "government": "Territorial",
+   "region": "Northwest Territories",
+   "location": "Northwest Territories",
+   "salary": "",
+   "posted": "",
+   "closing": "",
+   "url": "https://www.gov.nt.ca/careers/en/job/28688",
+   "direct": true,
+   "source": "nwt",
+   "sourceLabel": "Government of the Northwest Territories",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Seasonal Parks and Tourism Officer I $84k - $101k Yellowknife Closes: Jan 4, 2027 Posted 5 days ago",
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27"
+  },
+  {
+   "id": "nwt-da2da21641a0",
+   "title": "Senior Driver Examiner $96k - $115k Yellowknife Closes: Jan 4, 2027 Posted 5 days ago",
+   "employer": "Government of the Northwest Territories",
+   "government": "Territorial",
+   "region": "Northwest Territories",
+   "location": "Northwest Territories",
+   "salary": "",
+   "posted": "",
+   "closing": "",
+   "url": "https://www.gov.nt.ca/careers/en/job/28726",
+   "direct": true,
+   "source": "nwt",
+   "sourceLabel": "Government of the Northwest Territories",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Senior Driver Examiner $96k - $115k Yellowknife Closes: Jan 4, 2027 Posted 5 days ago",
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27"
+  },
+  {
+   "id": "nwt-46716373a566",
+   "title": "Relief Seasonal Parks and Tourism Officer II Yellowknife Closes: Jan 4, 2027 Posted 5 days ago",
+   "employer": "Government of the Northwest Territories",
+   "government": "Territorial",
+   "region": "Northwest Territories",
+   "location": "Northwest Territories",
+   "salary": "",
+   "posted": "",
+   "closing": "",
+   "url": "https://www.gov.nt.ca/careers/en/job/28690",
+   "direct": true,
+   "source": "nwt",
+   "sourceLabel": "Government of the Northwest Territories",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Relief Seasonal Parks and Tourism Officer II Yellowknife Closes: Jan 4, 2027 Posted 5 days ago",
    "firstSeen": "2026-12-27",
    "lastSeen": "2026-12-27"
   },
@@ -102,8 +162,8 @@
    "lastSeen": "2026-12-27"
   },
   {
-   "id": "nwt-a5d486c8300e",
-   "title": "Business Development Officer $106k - $126k Fort Smith Closes: Jan 4, 2027 Posted 5 days ago",
+   "id": "nwt-606343901900",
+   "title": "Business Development Officer $106k - $126k Fort Smith Closes: Jan 4, 2027 Posted 6 days ago",
    "employer": "Government of the Northwest Territories",
    "government": "Territorial",
    "region": "Northwest Territories",
@@ -117,7 +177,27 @@
    "sourceLabel": "Government of the Northwest Territories",
    "arrangement": "On-site",
    "student": false,
-   "description": "Business Development Officer $106k - $126k Fort Smith Closes: Jan 4, 2027 Posted 5 days ago",
+   "description": "Business Development Officer $106k - $126k Fort Smith Closes: Jan 4, 2027 Posted 6 days ago",
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27"
+  },
+  {
+   "id": "nwt-58765db996ef",
+   "title": "Maintenance Control Technician $88k - $105k Fort Smith Open until filled Posted 6 days ago",
+   "employer": "Government of the Northwest Territories",
+   "government": "Territorial",
+   "region": "Northwest Territories",
+   "location": "Northwest Territories",
+   "salary": "",
+   "posted": "",
+   "closing": "",
+   "url": "https://www.gov.nt.ca/careers/en/job/28656",
+   "direct": true,
+   "source": "nwt",
+   "sourceLabel": "Government of the Northwest Territories",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Maintenance Control Technician $88k - $105k Fort Smith Open until filled Posted 6 days ago",
    "firstSeen": "2026-12-27",
    "lastSeen": "2026-12-27"
   },
@@ -418,86 +498,6 @@
    "arrangement": "On-site",
    "student": false,
    "description": "Occupational Health and Safety (OHS) Officers - Edson, Grande Prairie, Red Deer and Medicine Hat in Various, AB",
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-27"
-  },
-  {
-   "id": "nwt-ffbad3b4d97c",
-   "title": "Seasonal Parks and Tourism Officer I $84k - $101k Yellowknife Closes: Jan 4, 2027 Posted 4 days ago",
-   "employer": "Government of the Northwest Territories",
-   "government": "Territorial",
-   "region": "Northwest Territories",
-   "location": "Northwest Territories",
-   "salary": "",
-   "posted": "",
-   "closing": "",
-   "url": "https://www.gov.nt.ca/careers/en/job/28688",
-   "direct": true,
-   "source": "nwt",
-   "sourceLabel": "Government of the Northwest Territories",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Seasonal Parks and Tourism Officer I $84k - $101k Yellowknife Closes: Jan 4, 2027 Posted 4 days ago",
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-27"
-  },
-  {
-   "id": "nwt-ca4a55e986c0",
-   "title": "Senior Driver Examiner $96k - $115k Yellowknife Closes: Jan 4, 2027 Posted 4 days ago",
-   "employer": "Government of the Northwest Territories",
-   "government": "Territorial",
-   "region": "Northwest Territories",
-   "location": "Northwest Territories",
-   "salary": "",
-   "posted": "",
-   "closing": "",
-   "url": "https://www.gov.nt.ca/careers/en/job/28726",
-   "direct": true,
-   "source": "nwt",
-   "sourceLabel": "Government of the Northwest Territories",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Senior Driver Examiner $96k - $115k Yellowknife Closes: Jan 4, 2027 Posted 4 days ago",
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-27"
-  },
-  {
-   "id": "nwt-8743f697625a",
-   "title": "Relief Seasonal Parks and Tourism Officer II Yellowknife Closes: Jan 4, 2027 Posted 4 days ago",
-   "employer": "Government of the Northwest Territories",
-   "government": "Territorial",
-   "region": "Northwest Territories",
-   "location": "Northwest Territories",
-   "salary": "",
-   "posted": "",
-   "closing": "",
-   "url": "https://www.gov.nt.ca/careers/en/job/28690",
-   "direct": true,
-   "source": "nwt",
-   "sourceLabel": "Government of the Northwest Territories",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Relief Seasonal Parks and Tourism Officer II Yellowknife Closes: Jan 4, 2027 Posted 4 days ago",
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-27"
-  },
-  {
-   "id": "nwt-749fe79fd7fc",
-   "title": "Maintenance Control Technician $88k - $105k Fort Smith Open until filled Posted 5 days ago",
-   "employer": "Government of the Northwest Territories",
-   "government": "Territorial",
-   "region": "Northwest Territories",
-   "location": "Northwest Territories",
-   "salary": "",
-   "posted": "",
-   "closing": "",
-   "url": "https://www.gov.nt.ca/careers/en/job/28656",
-   "direct": true,
-   "source": "nwt",
-   "sourceLabel": "Government of the Northwest Territories",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Maintenance Control Technician $88k - $105k Fort Smith Open until filled Posted 5 days ago",
    "firstSeen": "2026-12-26",
    "lastSeen": "2026-12-27"
   },
@@ -2182,6 +2182,26 @@
    "lastSeen": "2026-12-27"
   },
   {
+   "id": "new-brunswick-3b542516ad17",
+   "title": "Operation Worker I",
+   "employer": "Government of New Brunswick — DTI",
+   "government": "Provincial",
+   "region": "New Brunswick",
+   "location": "Perth-Andover",
+   "salary": "",
+   "posted": "",
+   "closing": "2027-01-11",
+   "url": "https://www.ere.gnb.ca/competition.aspx?culture=en-CA",
+   "direct": false,
+   "source": "new-brunswick",
+   "sourceLabel": "Government of New Brunswick",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Competition 18196 • DTI",
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-27"
+  },
+  {
    "id": "jb-ontario-0d40b4d534c6",
    "title": "park attendant",
    "employer": "Ontario Public Service",
@@ -2320,26 +2340,6 @@
    "description": "Public Service Commission, Government of Nova Scotia, Pictou (NS)",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-27"
-  },
-  {
-   "id": "new-brunswick-3b542516ad17",
-   "title": "Operation Worker I",
-   "employer": "Government of New Brunswick — DTI",
-   "government": "Provincial",
-   "region": "New Brunswick",
-   "location": "Perth-Andover",
-   "salary": "",
-   "posted": "",
-   "closing": "2027-01-11",
-   "url": "https://www.ere.gnb.ca/competition.aspx?culture=en-CA",
-   "direct": false,
-   "source": "new-brunswick",
-   "sourceLabel": "Government of New Brunswick",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Competition 18196 • DTI",
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-26"
   },
   {
    "id": "jb-federal-d7e5a989a496",
@@ -2959,7 +2959,7 @@
    "student": false,
    "description": "Competition 26-2000-026 • EECD",
    "firstSeen": "2026-12-19",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-4b4d0bb62e41",
@@ -2979,7 +2979,7 @@
    "student": false,
    "description": "Competition 26-2000-024 • EECD",
    "firstSeen": "2026-12-19",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-52adab1b568c",
@@ -2999,7 +2999,7 @@
    "student": false,
    "description": "Competition R78-2026-0253 • JPS",
    "firstSeen": "2026-12-19",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-f99cffa0fd1b",
@@ -3019,7 +3019,7 @@
    "student": false,
    "description": "Competition R78-2026-1083 • JPS",
    "firstSeen": "2026-12-19",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "jb-nova-scotia-4e4a2525c597",
@@ -3499,7 +3499,7 @@
    "student": false,
    "description": "Competition 26-2000-C41 • EECD",
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-c0d2a836dd0c",
@@ -3519,7 +3519,7 @@
    "student": false,
    "description": "Competition 18185 • FTB",
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-875a80e01a59",
@@ -3539,7 +3539,7 @@
    "student": false,
    "description": "Competition R78-2026-0182 • JPS",
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-97955470365f",
@@ -3559,7 +3559,7 @@
    "student": false,
    "description": "Competition R78-2026-1061 • JPS",
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-ef267e60118d",
@@ -3579,7 +3579,7 @@
    "student": false,
    "description": "Competition 18195 • DTI",
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-c49d7cf2f849",
@@ -3599,7 +3599,7 @@
    "student": false,
    "description": "Competition 17775 • DTI",
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-003e1ecf2027",
@@ -3619,7 +3619,7 @@
    "student": false,
    "description": "Competition R78-2026-1016 • JPS",
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "jb-nova-scotia-79609b33010c",
@@ -4299,7 +4299,7 @@
    "student": false,
    "description": "Competition 18205 • DIA",
    "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-98e11dd4db6a",
@@ -4319,7 +4319,7 @@
    "student": false,
    "description": "Competition 18179 • DTI",
    "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-54023a2ba202",
@@ -4339,7 +4339,7 @@
    "student": false,
    "description": "Competition 18188 • DTI",
    "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-55f5334ec918",
@@ -4359,7 +4359,7 @@
    "student": false,
    "description": "Competition 35-26-298 • DOH",
    "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "jb-nova-scotia-a60fd37d0662",
@@ -4619,7 +4619,7 @@
    "student": false,
    "description": "Competition 18144 • SNB",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-c44308c19781",
@@ -4639,7 +4639,7 @@
    "student": false,
    "description": "Competition DNR-26-15 • NR",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-fd46461e7299",
@@ -4659,7 +4659,7 @@
    "student": false,
    "description": "Competition DNR-26-16 • NR",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-7910b303ee69",
@@ -4679,7 +4679,7 @@
    "student": false,
    "description": "Competition 18182 • FTB",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-2f92513c1392",
@@ -4699,7 +4699,7 @@
    "student": false,
    "description": "Competition R78-2026-0432 • JPS",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-52c4659da5bd",
@@ -4719,7 +4719,7 @@
    "student": false,
    "description": "Competition 18072 • DTI",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-7e9415cda69e",
@@ -4739,7 +4739,7 @@
    "student": false,
    "description": "Competition 18084 • SNB",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-6dd31e874bf0",
@@ -4759,7 +4759,7 @@
    "student": false,
    "description": "Competition R76-2026-27-41 • SD",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-ec033f13ce09",
@@ -4779,7 +4779,7 @@
    "student": false,
    "description": "Competition 35-26-308 • DOH",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-03d78f8dabce",
@@ -4799,7 +4799,7 @@
    "student": false,
    "description": "Competition 26-2000-C40 • EECD",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-d3b031196828",
@@ -4819,7 +4819,7 @@
    "student": false,
    "description": "Competition R37-2026-27-31 • NBH",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "jb-nova-scotia-b4f07171ee5a",
@@ -5179,7 +5179,7 @@
    "student": false,
    "description": "Competition R76-2026-27-39 • SD",
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-49faf6f236e1",
@@ -5199,7 +5199,7 @@
    "student": false,
    "description": "Competition 24-6236-001 • PETL",
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-edee3df8f32f",
@@ -5219,7 +5219,7 @@
    "student": false,
    "description": "Competition 2025-SNB-SJL • SNB",
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-47be75039dd8",
@@ -5239,7 +5239,7 @@
    "student": false,
    "description": "Competition 15000 • DTI",
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-f8a4c16ff9e9",
@@ -5259,7 +5259,7 @@
    "student": false,
    "description": "Competition 15631 • SNB",
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-f12843e2ad08",
@@ -5279,7 +5279,7 @@
    "student": false,
    "description": "Competition 16008 • DTI",
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-69b0bd3e2381",
@@ -5299,7 +5299,7 @@
    "student": false,
    "description": "Competition 15215 • DTI",
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "jb-nova-scotia-d668dafcdd32",
@@ -5739,7 +5739,7 @@
    "student": false,
    "description": "Competition 18163 • DTI",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-9fa2c00064e1",
@@ -5759,7 +5759,7 @@
    "student": false,
    "description": "Competition 18118 • DTI",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-4bef2a8dbf7e",
@@ -5779,7 +5779,7 @@
    "student": false,
    "description": "Competition 18156 • DTI",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-aae653dba8d4",
@@ -5799,7 +5799,7 @@
    "student": false,
    "description": "Competition R76-2026-27-34 • SD",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "jb-federal-e3e4f4f31966",
@@ -6179,7 +6179,7 @@
    "student": false,
    "description": "Competition 18135 • DTI",
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "jb-nova-scotia-d85c72020b7f",
@@ -6499,7 +6499,7 @@
    "student": false,
    "description": "Competition 18120 • SNB",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "jb-nova-scotia-17cff019b773",
@@ -6639,7 +6639,7 @@
    "student": false,
    "description": "Competition 18103 • DTI",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "jb-nova-scotia-404a1cbd35ee",
@@ -7139,7 +7139,7 @@
    "student": false,
    "description": "Competition R78-2022-23-0481 • JPS",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-90cd2f7dc8a4",
@@ -7159,7 +7159,7 @@
    "student": false,
    "description": "Competition 17506 • SNB",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "jb-federal-e49ea40bc3a6",
@@ -7262,26 +7262,6 @@
    "lastSeen": "2026-12-27"
   },
   {
-   "id": "jb-federal-01fd5905097b",
-   "title": "Clinical Practice Lead, Nursing",
-   "employer": "Correctional Service Canada",
-   "government": "Federal",
-   "region": "Ontario",
-   "location": "Kingston (ON)",
-   "salary": "$120,299.00 annually",
-   "posted": "2026-11-27",
-   "closing": "",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50921172",
-   "direct": true,
-   "source": "jb-federal",
-   "sourceLabel": "Federal departments (via Job Bank)",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Correctional Service Canada, Kingston (ON)",
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-27"
-  },
-  {
    "id": "manitoba-e46056a8ac6f",
    "title": "INDIGENOUS ENGAGEMENT LEAD",
    "employer": "Manitoba Crown-Indigenous Corporation (MCIC)",
@@ -7319,7 +7299,7 @@
    "student": false,
    "description": "Competition 80-26-005 • ELG",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-dbf43feb05fe",
@@ -7339,7 +7319,7 @@
    "student": false,
    "description": "Competition DAAF-26-09 • AAF",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-b95f747e22a0",
@@ -7359,7 +7339,7 @@
    "student": false,
    "description": "Competition 15466 • SNB",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-8aa05ab9b9d3",
@@ -7379,7 +7359,7 @@
    "student": false,
    "description": "Competition 15403 • SNB",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-f2ed40f0db27",
@@ -7399,7 +7379,7 @@
    "student": false,
    "description": "Competition 15408 • SNB",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-085f6a35b996",
@@ -7419,7 +7399,7 @@
    "student": false,
    "description": "Competition R76-2026-27-18 • SD",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "new-brunswick-f6e0627f81e4",
@@ -7439,7 +7419,7 @@
    "student": false,
    "description": "Competition R76-2026-27-30 • SD",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-26"
+   "lastSeen": "2026-12-27"
   },
   {
    "id": "manitoba-362ff0b49497",
@@ -7570,7 +7550,7 @@
    "region": "Canada",
    "portalUrl": "https://www.jobbank.gc.ca/jobsearch/jobsearch?empl=Government+of+Canada&sort=D&page=1",
    "status": "ok",
-   "count": 82,
+   "count": 81,
    "lastOk": "2026-12-27"
   },
   {
@@ -7609,10 +7589,9 @@
    "government": "Provincial",
    "region": "New Brunswick",
    "portalUrl": "https://www.ere.gnb.ca/competition.aspx?culture=en-CA",
-   "status": "no_listings_parsed",
-   "count": 0,
-   "lastOk": "2026-12-26",
-   "carried": 50
+   "status": "ok",
+   "count": 50,
+   "lastOk": "2026-12-27"
   },
   {
    "key": "newfoundland",
@@ -7662,7 +7641,7 @@
    "region": "Manitoba",
    "portalUrl": "https://jobsearch.gov.mb.ca/rss/newJobPostingsFeed.rss",
    "status": "ok",
-   "count": 68,
+   "count": 67,
    "lastOk": "2026-12-27"
   },
   {
@@ -7692,7 +7671,7 @@
    "region": "Nova Scotia",
    "portalUrl": "https://www.jobbank.gc.ca/jobsearch/jobsearch?empl=Government+of+Nova+Scotia&sort=D&page=1",
    "status": "ok",
-   "count": 122,
+   "count": 119,
    "lastOk": "2026-12-27"
   },
   {
@@ -7751,7 +7730,7 @@
    "government": "Territorial",
    "region": "Yukon",
    "portalUrl": "https://yukon.ca/en/employment",
-   "status": "blocked_or_challenge",
+   "status": "no_listings_parsed",
    "count": 0,
    "lastOk": ""
   },
