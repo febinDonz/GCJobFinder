@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T03:37:24+00:00",
+ "generatedAt": "2027-01-02T17:34:02+00:00",
  "jobs": [
   {
    "id": "gc-jobs-2f3de2fa3b80",
@@ -242,6 +242,46 @@
    "lastSeen": "2027-01-02"
   },
   {
+   "id": "gc-jobs-c30df974fe31",
+   "title": "Public Services and Procurement Canada — Real Property Services",
+   "employer": "Public Services and Procurement Canada",
+   "government": "Federal",
+   "region": "Canada",
+   "location": "Canada-wide",
+   "salary": "$32.92 to $35.80 per hour",
+   "posted": "",
+   "closing": "2027-01-04",
+   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page2440?fromMenu=true",
+   "direct": false,
+   "source": "gc-jobs",
+   "sourceLabel": "GC Jobs (federal public service)",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Public Services and Procurement Canada - Real Property Services. Canada-wide",
+   "firstSeen": "2027-01-02",
+   "lastSeen": "2027-01-02"
+  },
+  {
+   "id": "gc-jobs-5cfc4c3466e7",
+   "title": "Open positions — National Defence",
+   "employer": "National Defence",
+   "government": "Federal",
+   "region": "Quebec",
+   "location": "Valcartier, QC",
+   "salary": "",
+   "posted": "",
+   "closing": "2027-01-04",
+   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page2440?fromMenu=true",
+   "direct": false,
+   "source": "gc-jobs",
+   "sourceLabel": "GC Jobs (federal public service)",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Current openings may be available with National Defence in Valcartier, QC.",
+   "firstSeen": "2027-01-02",
+   "lastSeen": "2027-01-02"
+  },
+  {
    "id": "alberta-64486d75c1f0",
    "title": "Palaeontology Interpretation Specialist",
    "employer": "Alberta Public Service",
@@ -298,6 +338,26 @@
    "arrangement": "On-site",
    "student": false,
    "description": "Lead Interpreter in Dinosaur Provincial Park, AB",
+   "firstSeen": "2027-01-02",
+   "lastSeen": "2027-01-02"
+  },
+  {
+   "id": "nwt-7b701ecee329",
+   "title": "Community Health, Licensed Practical Nurse - One (1) Year Term $88k - $105k Tłı̨chǫ Region Open until filled Posted 3 days ago",
+   "employer": "Government of the Northwest Territories",
+   "government": "Territorial",
+   "region": "Northwest Territories",
+   "location": "Northwest Territories",
+   "salary": "",
+   "posted": "",
+   "closing": "",
+   "url": "https://www.gov.nt.ca/careers/en/job/28404",
+   "direct": true,
+   "source": "nwt",
+   "sourceLabel": "Government of the Northwest Territories",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Community Health, Licensed Practical Nurse - One (1) Year Term $88k - $105k Tłı̨chǫ Region Open until filled Posted 3 days ago",
    "firstSeen": "2027-01-02",
    "lastSeen": "2027-01-02"
   },
@@ -378,26 +438,6 @@
    "arrangement": "On-site",
    "student": false,
    "description": "Wildfire Communication Technician in Various, AB",
-   "firstSeen": "2027-01-01",
-   "lastSeen": "2027-01-02"
-  },
-  {
-   "id": "nwt-2b7225476619",
-   "title": "Community Health, Licensed Practical Nurse - One (1) Year Term $88k - $105k Tłı̨chǫ Region Open until filled Posted 2 days ago",
-   "employer": "Government of the Northwest Territories",
-   "government": "Territorial",
-   "region": "Northwest Territories",
-   "location": "Northwest Territories",
-   "salary": "",
-   "posted": "",
-   "closing": "",
-   "url": "https://www.gov.nt.ca/careers/en/job/28404",
-   "direct": true,
-   "source": "nwt",
-   "sourceLabel": "Government of the Northwest Territories",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Community Health, Licensed Practical Nurse - One (1) Year Term $88k - $105k Tłı̨chǫ Region Open until filled Posted 2 days ago",
    "firstSeen": "2027-01-01",
    "lastSeen": "2027-01-02"
   },
@@ -4322,26 +4362,6 @@
    "lastSeen": "2026-12-29"
   },
   {
-   "id": "jb-federal-fa9f5026b372",
-   "title": "Director General, Ombuds, Workplace Integrity and Effectiveness",
-   "employer": "Canada Border Services Agency",
-   "government": "Federal",
-   "region": "Ontario",
-   "location": "Ottawa (ON)",
-   "salary": "$172,584.00 annually",
-   "posted": "2026-12-14",
-   "closing": "",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50923151",
-   "direct": true,
-   "source": "jb-federal",
-   "sourceLabel": "Federal departments (via Job Bank)",
-   "arrangement": "On-site",
-   "student": false,
-   "description": "Canada Border Services Agency, Ottawa (ON)",
-   "firstSeen": "2026-12-26",
-   "lastSeen": "2027-01-02"
-  },
-  {
    "id": "jb-nova-scotia-0425f820c82b",
    "title": "field mechanic, heavy equipment",
    "employer": "Nova Scotia Public Service Commission",
@@ -4440,6 +4460,26 @@
    "description": "Public Service Commission, Government of Nova Scotia, solutions architect - information technology (IT)",
    "firstSeen": "2026-12-26",
    "lastSeen": "2026-12-31"
+  },
+  {
+   "id": "jb-federal-fa9f5026b372",
+   "title": "Director General, Ombuds, Workplace Integrity and Effectiveness",
+   "employer": "Canada Border Services Agency",
+   "government": "Federal",
+   "region": "Ontario",
+   "location": "Ottawa (ON)",
+   "salary": "$172,584.00 annually",
+   "posted": "2026-12-14",
+   "closing": "",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50923151",
+   "direct": true,
+   "source": "jb-federal",
+   "sourceLabel": "Federal departments (via Job Bank)",
+   "arrangement": "On-site",
+   "student": false,
+   "description": "Canada Border Services Agency, Ottawa (ON)",
+   "firstSeen": "2026-12-26",
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "manitoba-5812dffacf83",
@@ -5369,9 +5409,11 @@
    "government": "Federal",
    "region": "Canada",
    "portalUrl": "https://www.jobbank.gc.ca/jobsearch/jobsearch?empl=Government+of+Canada&sort=D&page=1",
-   "status": "ok",
-   "count": 1,
-   "lastOk": "2027-01-02"
+   "status": "unavailable",
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable",
+   "lastOk": "2027-01-02",
+   "carried": 1
   },
   {
    "key": "gc-jobs",
@@ -5380,7 +5422,7 @@
    "region": "Canada",
    "portalUrl": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page2440?fromMenu=true",
    "status": "ok",
-   "count": 18,
+   "count": 20,
    "lastOk": "2027-01-02"
   },
   {
@@ -5461,7 +5503,7 @@
    "region": "Manitoba",
    "portalUrl": "https://jobsearch.gov.mb.ca/rss/newJobPostingsFeed.rss",
    "status": "ok",
-   "count": 61,
+   "count": 59,
    "lastOk": "2027-01-02"
   },
   {
@@ -5483,7 +5525,7 @@
    "portalUrl": "https://www.jobbank.gc.ca/jobsearch/jobsearch?empl=Government+of+Newfoundland+and+Labrador&sort=D&page=1",
    "status": "unavailable",
    "count": 0,
-   "error": "HTTP Error 503: Service Unavailable",
+   "error": "HTTP Error 500: Internal Server Error",
    "lastOk": ""
   },
   {
@@ -5494,7 +5536,7 @@
    "portalUrl": "https://www.jobbank.gc.ca/jobsearch/jobsearch?empl=Government+of+Nova+Scotia&sort=D&page=1",
    "status": "unavailable",
    "count": 0,
-   "error": "HTTP Error 503: Service Unavailable",
+   "error": "HTTP Error 500: Internal Server Error",
    "lastOk": "2026-12-31",
    "carried": 72
   },
@@ -5516,7 +5558,7 @@
    "portalUrl": "https://www.jobbank.gc.ca/jobsearch/jobsearch?empl=Ontario+Public+Service&sort=D&page=1",
    "status": "unavailable",
    "count": 0,
-   "error": "HTTP Error 503: Service Unavailable",
+   "error": "HTTP Error 500: Internal Server Error",
    "lastOk": "2026-12-31",
    "carried": 15
   },
@@ -5528,7 +5570,7 @@
    "portalUrl": "https://www.jobbank.gc.ca/jobsearch/jobsearch?empl=Government+of+Prince+Edward+Island&sort=D&page=1",
    "status": "unavailable",
    "count": 0,
-   "error": "HTTP Error 503: Service Unavailable",
+   "error": "HTTP Error 500: Internal Server Error",
    "lastOk": ""
   },
   {
@@ -5557,7 +5599,7 @@
    "government": "Territorial",
    "region": "Yukon",
    "portalUrl": "https://yukon.ca/en/employment",
-   "status": "blocked_or_challenge",
+   "status": "no_listings_parsed",
    "count": 0,
    "lastOk": ""
   },
@@ -5579,7 +5621,7 @@
    "portalUrl": "https://www.jobbank.gc.ca/jobsearch/jobsearch?empl=Government+of+Nunavut&sort=D&page=1",
    "status": "unavailable",
    "count": 0,
-   "error": "<urlopen error timed out>",
+   "error": "HTTP Error 500: Internal Server Error",
    "lastOk": ""
   },
   {
